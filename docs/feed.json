@@ -198,7 +198,7 @@
                     "title": "flele_aya.nar",
                     "size_in_bytes": 3291112,
                     "_ex": {
-                        "download_count": 2
+                        "download_count": 3
                     }
                 }
             ]
@@ -331,7 +331,7 @@
                     "title": "simultaneous-interpreter.nar",
                     "size_in_bytes": 1370318,
                     "_ex": {
-                        "download_count": 759
+                        "download_count": 760
                     }
                 }
             ]
@@ -1100,7 +1100,7 @@
                     "title": "my_own_translator.nar",
                     "size_in_bytes": 10337125,
                     "_ex": {
-                        "download_count": 371
+                        "download_count": 372
                     }
                 }
             ]
