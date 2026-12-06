@@ -6,6 +6,15 @@
 <description>GitHubで公開されているNARファイルを一覧表示する</description>
 <atom:link href="https://nikolat.github.io/sosiremi/ghost/rss2.xml" rel="self" type="application/rss+xml" />
 <item>
+    <title>claudia</title>
+    <link>https://github.com/ponapalt/claudia</link>
+    <description></description>
+    <category>ghost</category>
+    <dc:creator>ponapalt</dc:creator>
+    <guid isPermaLink="false">ponapalt/claudia</guid>
+    <pubDate>Mon, 07 Dec 2026 05:25:12 +0900</pubDate>
+</item>
+<item>
     <title>ponyaduma</title>
     <link>https://github.com/ponapalt/ponyaduma</link>
     <description>ぽにゃづまなのです。</description>
@@ -49,15 +58,6 @@
     <dc:creator>YAYA-shiori</dc:creator>
     <guid isPermaLink="false">YAYA-shiori/_the_hand_</guid>
     <pubDate>Sun, 06 Dec 2026 19:08:27 +0900</pubDate>
-</item>
-<item>
-    <title>claudia</title>
-    <link>https://github.com/ponapalt/claudia</link>
-    <description></description>
-    <category>ghost</category>
-    <dc:creator>ponapalt</dc:creator>
-    <guid isPermaLink="false">ponapalt/claudia</guid>
-    <pubDate>Sun, 06 Dec 2026 18:26:24 +0900</pubDate>
 </item>
 <item>
     <title>jong-whanwhan</title>
