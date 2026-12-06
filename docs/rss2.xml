@@ -6,40 +6,13 @@
 <description>GitHubで公開されているNARファイルを一覧表示する</description>
 <atom:link href="https://nikolat.github.io/sosiremi/rss2.xml" rel="self" type="application/rss+xml" />
 <item>
-    <title>claudia</title>
-    <link>https://github.com/ponapalt/claudia</link>
-    <description></description>
-    <category>ghost</category>
-    <dc:creator>ponapalt</dc:creator>
-    <guid isPermaLink="false">ponapalt/claudia</guid>
-    <pubDate>Sat, 05 Dec 2026 18:12:44 +0900</pubDate>
-</item>
-<item>
     <title>ponyaduma</title>
     <link>https://github.com/ponapalt/ponyaduma</link>
     <description>ぽにゃづまなのです。</description>
     <category>ghost</category>
     <dc:creator>ponapalt</dc:creator>
     <guid isPermaLink="false">ponapalt/ponyaduma</guid>
-    <pubDate>Thu, 03 Dec 2026 17:06:46 +0900</pubDate>
-</item>
-<item>
-    <title>shiories</title>
-    <link>https://github.com/YAYA-shiori/shiories</link>
-    <description>SHIORIES</description>
-    <category>ghost</category>
-    <dc:creator>YAYA-shiori</dc:creator>
-    <guid isPermaLink="false">YAYA-shiori/shiories</guid>
-    <pubDate>Thu, 03 Dec 2026 17:03:01 +0900</pubDate>
-</item>
-<item>
-    <title>_the_hand_</title>
-    <link>https://github.com/YAYA-shiori/_the_hand_</link>
-    <description>嫌ゴ「The Hand」Phase &#34;xxxx&#34;</description>
-    <category>ghost</category>
-    <dc:creator>YAYA-shiori</dc:creator>
-    <guid isPermaLink="false">YAYA-shiori/_the_hand_</guid>
-    <pubDate>Thu, 03 Dec 2026 17:03:06 +0900</pubDate>
+    <pubDate>Sun, 06 Dec 2026 19:11:15 +0900</pubDate>
 </item>
 <item>
     <title>bonsyou</title>
@@ -48,7 +21,16 @@
     <category>ghost</category>
     <dc:creator>ponapalt</dc:creator>
     <guid isPermaLink="false">ponapalt/bonsyou</guid>
-    <pubDate>Thu, 03 Dec 2026 17:03:01 +0900</pubDate>
+    <pubDate>Sun, 06 Dec 2026 19:12:36 +0900</pubDate>
+</item>
+<item>
+    <title>shiories</title>
+    <link>https://github.com/YAYA-shiori/shiories</link>
+    <description>SHIORIES</description>
+    <category>ghost</category>
+    <dc:creator>YAYA-shiori</dc:creator>
+    <guid isPermaLink="false">YAYA-shiori/shiories</guid>
+    <pubDate>Sun, 06 Dec 2026 19:10:21 +0900</pubDate>
 </item>
 <item>
     <title>flele_aya</title>
@@ -57,7 +39,61 @@
     <category>ghost</category>
     <dc:creator>YAYA-shiori</dc:creator>
     <guid isPermaLink="false">YAYA-shiori/flele_aya</guid>
-    <pubDate>Thu, 03 Dec 2026 17:02:43 +0900</pubDate>
+    <pubDate>Sun, 06 Dec 2026 19:09:59 +0900</pubDate>
+</item>
+<item>
+    <title>_the_hand_</title>
+    <link>https://github.com/YAYA-shiori/_the_hand_</link>
+    <description>嫌ゴ「The Hand」Phase &#34;xxxx&#34;</description>
+    <category>ghost</category>
+    <dc:creator>YAYA-shiori</dc:creator>
+    <guid isPermaLink="false">YAYA-shiori/_the_hand_</guid>
+    <pubDate>Sun, 06 Dec 2026 19:08:27 +0900</pubDate>
+</item>
+<item>
+    <title>claudia</title>
+    <link>https://github.com/ponapalt/claudia</link>
+    <description></description>
+    <category>ghost</category>
+    <dc:creator>ponapalt</dc:creator>
+    <guid isPermaLink="false">ponapalt/claudia</guid>
+    <pubDate>Sun, 06 Dec 2026 18:26:24 +0900</pubDate>
+</item>
+<item>
+    <title>jong-whanwhan</title>
+    <link>https://github.com/nikolat/jong-whanwhan</link>
+    <description>麻雀クライアントゴースト</description>
+    <category>ghost</category>
+    <dc:creator>nikolat</dc:creator>
+    <guid isPermaLink="false">nikolat/jong-whanwhan</guid>
+    <pubDate>Sat, 12 Nov 2022 20:37:09 +0900</pubDate>
+</item>
+<item>
+    <title>jong-chunchun</title>
+    <link>https://github.com/nikolat/jong-chunchun</link>
+    <description>麻雀クライアントゴースト</description>
+    <category>ghost</category>
+    <dc:creator>nikolat</dc:creator>
+    <guid isPermaLink="false">nikolat/jong-chunchun</guid>
+    <pubDate>Sat, 12 Nov 2022 20:35:54 +0900</pubDate>
+</item>
+<item>
+    <title>jong-rinrin</title>
+    <link>https://github.com/nikolat/jong-rinrin</link>
+    <description>麻雀クライアントゴースト</description>
+    <category>ghost</category>
+    <dc:creator>nikolat</dc:creator>
+    <guid isPermaLink="false">nikolat/jong-rinrin</guid>
+    <pubDate>Sat, 12 Nov 2022 20:34:32 +0900</pubDate>
+</item>
+<item>
+    <title>jong-bari</title>
+    <link>https://github.com/nikolat/jong-bari</link>
+    <description>麻雀サーバーゴースト</description>
+    <category>ghost</category>
+    <dc:creator>nikolat</dc:creator>
+    <guid isPermaLink="false">nikolat/jong-bari</guid>
+    <pubDate>Fri, 09 Jun 2023 17:01:11 +0900</pubDate>
 </item>
 <item>
     <title>sakura-restore</title>
@@ -184,33 +220,6 @@
     <dc:creator>lost-nd-xxx</dc:creator>
     <guid isPermaLink="false">lost-nd-xxx/LuminousModulation_Radio</guid>
     <pubDate>Mon, 19 Oct 2026 16:03:35 +0900</pubDate>
-</item>
-<item>
-    <title>jong-rinrin</title>
-    <link>https://github.com/nikolat/jong-rinrin</link>
-    <description>麻雀クライアントゴースト</description>
-    <category>ghost</category>
-    <dc:creator>nikolat</dc:creator>
-    <guid isPermaLink="false">nikolat/jong-rinrin</guid>
-    <pubDate>Sat, 12 Nov 2022 20:34:32 +0900</pubDate>
-</item>
-<item>
-    <title>jong-whanwhan</title>
-    <link>https://github.com/nikolat/jong-whanwhan</link>
-    <description>麻雀クライアントゴースト</description>
-    <category>ghost</category>
-    <dc:creator>nikolat</dc:creator>
-    <guid isPermaLink="false">nikolat/jong-whanwhan</guid>
-    <pubDate>Sat, 12 Nov 2022 20:37:09 +0900</pubDate>
-</item>
-<item>
-    <title>jong-chunchun</title>
-    <link>https://github.com/nikolat/jong-chunchun</link>
-    <description>麻雀クライアントゴースト</description>
-    <category>ghost</category>
-    <dc:creator>nikolat</dc:creator>
-    <guid isPermaLink="false">nikolat/jong-chunchun</guid>
-    <pubDate>Sat, 12 Nov 2022 20:35:54 +0900</pubDate>
 </item>
 <item>
     <title>something_like_balloon</title>
@@ -526,15 +535,6 @@
     <dc:creator>nikolat</dc:creator>
     <guid isPermaLink="false">nikolat/bee</guid>
     <pubDate>Mon, 02 Jan 2023 10:40:13 +0900</pubDate>
-</item>
-<item>
-    <title>jong-bari</title>
-    <link>https://github.com/nikolat/jong-bari</link>
-    <description>麻雀サーバーゴースト</description>
-    <category>ghost</category>
-    <dc:creator>nikolat</dc:creator>
-    <guid isPermaLink="false">nikolat/jong-bari</guid>
-    <pubDate>Fri, 09 Jun 2023 17:01:11 +0900</pubDate>
 </item>
 <item>
     <title>Shennong_kanadome</title>
