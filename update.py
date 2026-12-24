@@ -46,7 +46,6 @@ class GitHubNarStation(crawler.GitHubApiCrawler):
 				assets = [a for a in l_item['assets'] if a['content_type'] in ['application/x-nar', 'application/zip', 'application/x-zip-compressed', 'application/octet-stream']]
 				if len(assets) == 0:
 					logger.debug(f'NAR file is not found in {item["full_name"]}')
-					logger.debug(f'content_type: {l_item["assets"][0]["content_type"]}')
 					continue
 				if item['full_name'] in config['redirect'] and 'filename' in config['redirect'][item['full_name']]:
 					for ast in assets:
