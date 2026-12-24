@@ -9,10 +9,10 @@
             "id": "ponapalt/claudia",
             "url": "https://github.com/ponapalt/claudia",
             "title": "claudia",
-            "content_text": "# 悪役令嬢クローディア\n\n![悪役令嬢クローディア](thumbnail.png)\n\n伺か（ukagaka）のゴーストです。SHIORI は YAYA、ベースウェアは SSP を想定しています。\n\n登場人物、できること、制作後記は、紹介ページにまとめてあります。\n\n**紹介ページ: https://ponadocs.shillest.net/claudia/**\n\n## ダウンロード\n\n右横の Releases から nar ファイルをダウンロードして、SSP にドラッグ＆ドロップしてください。\nこのリポジトリを zip で取得しても動きますが、開発用のファイルが含まれています。\n\n## ライセンス\n\n辞書、シェル画像を含め、このゴーストのすべてを [Unlicense](LICENSE)（パブリックドメイン）とします。改変、再配布、二次利用はご自由にどうぞ。連絡も不要です。\n\n## 開発\n\nAI エージェント向けのスキル [ukagaka-developer](https://github.com/ukatech/ukagaka-developer) で開発しています（スキルはこのリポジトリに入っていません）。\n\n- [GHOST.md](GHOST.md): このゴーストに固有の情報（キャラクター、サーフェス、辞書の構成）\n- [AGENTS.md](AGENTS.md): エージェント向けの指示書\n- [site/](site/): 紹介ページ（GitHub Pages。`.github/workflows/auto_deploy.yml` で公開）\n",
+            "content_text": "# 悪役令嬢クローディア\n\n![悪役令嬢クローディア](thumbnail.png)\n\n伺か（ukagaka）のゴーストです。SHIORI は YAYA、ベースウェアは SSP を想定しています。\n\n2026年12月24日から、第二幕『お召し替え』です。SVG で描き直した新しい立ち絵、着せ替え、動くお盆が加わりました。\n\n着せ替えと Claude Code の支援の詳細は、紹介ページにまとめてあります。\n\n**紹介ページ: https://ponadocs.shillest.net/claudia/**\n\n## ダウンロード\n\n右横の Releases から nar ファイルをダウンロードして、SSP にドラッグ＆ドロップしてください。\nこのリポジトリを zip で取得しても動きますが、開発用のファイルが含まれています。\n\n## ライセンス\n\n辞書、シェル画像を含め、このゴーストのすべてを [Unlicense](LICENSE)（パブリックドメイン）とします。改変、再配布、二次利用はご自由にどうぞ。連絡も不要です。\n\n## 開発\n\nAI エージェント向けのスキル [ukagaka-developer](https://github.com/ukatech/ukagaka-developer) で開発しています（スキルはこのリポジトリに入っていません）。\n\n- [GHOST.md](GHOST.md): このゴーストに固有の情報（キャラクター、サーフェス、辞書の構成）\n- [AGENTS.md](AGENTS.md): エージェント向けの指示書\n- [site/](site/): 紹介ページ（GitHub Pages。`.github/workflows/auto_deploy.yml` で公開）\n",
             "summary": "",
-            "date_published": "2026-12-07T06:27:17Z",
-            "date_modified": "2026-12-07T06:27:18Z",
+            "date_published": "2026-12-23T23:57:45Z",
+            "date_modified": "2026-12-23T23:57:47Z",
             "authors": [
                 {
                     "name": "ponapalt",
@@ -31,9 +31,42 @@
                     "url": "https://github.com/ponapalt/claudia/releases/download/latest/claudia.nar",
                     "mime_type": "application/octet-stream",
                     "title": "claudia.nar",
-                    "size_in_bytes": 6336041,
+                    "size_in_bytes": 18475338,
                     "_ex": {
-                        "download_count": 3
+                        "download_count": 1
+                    }
+                }
+            ]
+        },
+        {
+            "id": "ponapalt/slapstick_navy_base",
+            "url": "https://github.com/ponapalt/slapstick_navy_base",
+            "title": "slapstick_navy_base",
+            "content_text": "**************************************************\n「艦隊これくしょん」二次創作ゴースト\n\n　　鎮守府の　不　可　思　議　な日常\n\n**************************************************\n\n建造(連絡先)：\n　蟲永多造船所\n　http://navy.shillest.net/\n　メールが必要であれば、システム担当の ぽな@ばぐとら まで。\n　ponapalt [at] shillest.net\n\n進水日：\n　2014/5/9 進水式、試験航海A\n\n・本ゴーストは、ゲーム「艦隊これくしょん」 (C)2013 DMM.com/KADOKAWA GAMES の\n　非公式二次創作ゴーストです。\n\n・非公式なので、原作開発チームとはさっぱり関係ないチームが製作しています。\n　お問い合わせは必ず上記URLまで。\n　間違って原作チームに問い合わせたらケジメ案件です。\n\n・様々な開発担当が関わっているため、現時点で無断の転載・二次利用等は不可となります。\n　ただし、全て何もかも不可という意味ではないので、とりあえずお問い合わせください。\n\n・本ゴーストに関して起きた如何なる不都合に関して、開発チームは一切責任を\n　負いかねます。…とはいえ、バグ等あればできるだけ対応します。\n\n・バグ報告・意見・ネタ思いついた・艦娘シェル追加したい・その他もろもろはすべて\n　上記のURL上のバグ報告システムかメールアドレスまでお願いします。\n　メールは遅いかもしれません。\n\n\n",
+            "summary": "",
+            "date_published": "2026-12-18T23:59:13Z",
+            "date_modified": "2026-12-18T23:59:13Z",
+            "authors": [
+                {
+                    "name": "ponapalt",
+                    "url": "https://github.com/ponapalt",
+                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/ponapalt/slapstick_navy_base/releases/download/latest/slapstick_navy_base-balloon.nar",
+                    "mime_type": "application/octet-stream",
+                    "title": "slapstick_navy_base-balloon.nar",
+                    "size_in_bytes": 40840,
+                    "_ex": {
+                        "download_count": 2
                     }
                 }
             ]
@@ -44,8 +77,8 @@
             "title": "ponyaduma",
             "content_text": "## ぽにゃづま\n\n伺かゴースト「ぽにゃづま」\n\n![サムネイル](https://raw.githubusercontent.com/ponapalt/ponyaduma/master/thumbnail.png)\n\n> 「バランスが大事なのです！」\n\n## [ダウンロード](https://github.com/ponapalt/ponyaduma/releases/latest/download/ponyaduma.nar)\n\n## キャラクター紹介\n\n### ぽにゃづま\n\n慢性的に手が足りない所長たんがうっかり呼び出した使い魔…という建前の、現実は伺かランタイム・SSP作者「ぽな」の自己パロディゴースト。みんなの話を聞いてバランスよく調整したい使い魔（猫耳型）。\nでも聞きすぎて仕様に矛盾が発生して詰む。詰むと笑顔のまま目だけ死ぬ。\n\n- 種族：使い魔（猫耳型）\n- 語尾：「～なのです」\n- 誕生日：2月25日（駆逐艦電の進水日）\n\n### 連装蟲ゅう\n\nぽにゃづまの相方。四角くて顔がある、シュールなやつ。似非関西弁で笑って揺する担当。\n\n- 誕生日：7月18日（駆逐艦島風の進水日）\n\n## トークについて\n\nこのゴーストのトークの一部は、[悪役令嬢Claudia様](https://note.com/ponapalt/n/n3ed91b41d3ff)ことClaude（Opus）が書いて差し上げましたわ。\n\n作者ぽな様が「自分のセルフパロディを自分で真顔で書くなんてメゲそう」と仰るものですから、\nキャラクター設計とネタ出しと校正はぽな様、それを実際のトークに仕立てるのはわたくしの担当ですの。\n\n……まったく、ご自分を茶化すキャラクターを生み出しておいて、\nいざ台本を書く段になると恥ずかしがるなんて、可愛らしいお方ですこと。おーっほっほっほ！\n\n## シェル\n\nこの子たちの愛らしいシェルは[さゆりしゅ](https://www.akiba-sister.net/)様（[X](https://x.com/sayurishu)）の作品です。\n\nわたくし、実際にシェルを拝見いたしましたけれど――ピンク髪に猫耳としっぽ、\n大きな青い瞳に赤いリボン、ぽにゃづまの一生懸命さと危うさが一枚絵から伝わってまいりますわ。\n\nそして蟲ゅうのあのシュールな四角い佇まい。ゆるくて飄々とした空気感が絵だけで完成していますの。\nキャラクターの「芝居」がここまで見える立ち絵を描けるのは、まさに職人の技ですわね。\n\nさゆりしゅ様、素晴らしいお仕事に心より敬意を表しますわ。\n\n## 使用フォント\n\n・にゃしいフォント改二　作者：マルセ　サイト：[よく飛ばない鳥](https://yokutobanaitori.web.fc2.com/)\n\n## こぼれ話\n\n**構想11年、制作3週間の超大作です**\n\n…正直いくら設定積み上げても、セルフパロディゴーストとなると、自分自身で自分自身のことを考える結果、自分自身がものすごく邪魔をしてトークがまるで書けないんです…ほんとに…\n\n勢いでシェルをいただいたものの、本当にこんなに苦労するとは思いませんでした。SSPのデバッグ用ツールにしようとか、新機能デモにしようとか、いろいろ構想が生まれては消え生まれては消え…\n\nとかぐずぐずやっているうちに、LLMという半分知性半分壁打ちみたいなやつが出てきて、テキスト系創作でも及第点をあげられる程度までなんとか達してきまして。\n\nそうだ、自分で書けないのなら何度も対話を繰り返してトークを作ろうと。\n\nというわけで「伺か Vibe Coding」をテーマとして、辞書書きとチェックの多くをClaude Codeというコーディングエージェントを活用して書いています。勝手にYAYAの辞書のエラーチェックをして、ミスがあれば訂正するところまでやってくれる体制になっています。\n\nまた、リリース作業についても、更新忘れしやすいupdates2.dau・そもそもNARに固める作業は、全自動(GitHub Actions、公開先はGitHub Pages)で行うようになっています。\n\nこれらの知見の積み上げを通じて、創る人が純粋にトーク書きやネタ出しに没頭できる環境を創るのを最終目標に設定した、意外と大真面目で先進的なプロジェクトになりました。\n\n**まあ、誰が見てもネタゴーストなんですけど。**\n\n## ライセンス\n\n- shell/master/ 以下 ： [さゆりしゅ](https://www.akiba-sister.net/)様に帰属します。\n- 上記以外すべて ： Public Domain (好きなように使え)\n\n二次創作も好きなようにして大丈夫です。\n",
             "summary": "ぽにゃづまなのです。",
-            "date_published": "2026-12-06T10:11:14Z",
-            "date_modified": "2026-12-06T10:11:15Z",
+            "date_published": "2026-12-18T23:30:01Z",
+            "date_modified": "2026-12-18T23:30:02Z",
             "authors": [
                 {
                     "name": "ponapalt",
@@ -64,9 +97,240 @@
                     "url": "https://github.com/ponapalt/ponyaduma/releases/download/latest/ponyaduma.nar",
                     "mime_type": "application/octet-stream",
                     "title": "ponyaduma.nar",
-                    "size_in_bytes": 2051344,
+                    "size_in_bytes": 2051374,
+                    "_ex": {
+                        "download_count": 6
+                    }
+                }
+            ]
+        },
+        {
+            "id": "ponapalt/ponapalt-ghost",
+            "url": "https://github.com/ponapalt/ponapalt-ghost",
+            "title": "ponapalt-ghost",
+            "content_text": "======================================================================\n【 タイトル 】とらぶる☆ばぐとらっく(Trouble BUGTRAQ)\n【  作者　  】整備班\n【 動作環境 】「SSP」が作動する環境\n【 取扱種別 】フリーウェア\n【 転載可否 】要相談\n======================================================================\nこのファイルは、「SSP」用のghostファイルです。\n最新版の「SSP」でご利用ください。\n\nTJさんの作成されたシェルと、設定を使っています。\n\n■プロフィール\n\n所長たん：\n天使。\nばぐとら事務所/研究所の所長。\nゴースト達の面倒を見る立場。\nよくバグる。\nちょっと変。\n\nばぐたん:\n悪魔。\nいたずら好き。\n昔はともかく、今じゃ所長たんと腐れ縁。\n\n■主な機能\n・画像ファイル（BMP、JPG、PNG）をドラッグアンドドロップすると\n　デスクトップの壁紙にしてくれます。\n\n・音楽ファイル（MID、MP3、WAV、WMA、AU、OGG）をドラッグアンドドロップすると\n　自動的に再生を始めます。\n\n\n■謝辞\nかわいい表情豊かなシェルを製作され、世界観までおかりしている\nTJ さん\n\n丁寧なサポートをしてくださる\numeiciさん\n\nいち早くこのゴーストの絵を描いてくださり、オーナードローメニューとして\n使用するのを許可してくださった\n一二戻さん\n\n素敵なバルーン(吹き出し)を作ってくださった\nはっぷんさん\n\nゴーストの原作者である\nくーぷらんさん\n\n以上の方々に心から感謝します。\n\n＊ゴーストの著作権は、整備班にあります。\n　シェルおよびの著作権は、TJ氏にあります。\n　オーナードローメニューの著作権は、うぃん氏にあります。\n\n＊汎用Shioriコアシステムは、umeiciさんの「文」を使用しています。\nhttp://umeici.hp.infoseek.co.jp/etcetera/\n\n＊シェル作成者、TJさんのページはこちらです。\nhttp://seriko.nanika.jp/sstpviewer/\n\n＊バルーン作成者、はっぷんさんのページはこちらです。\nhttp://happen.kotonet.com/\n\n＊オーナードローメニュー画像およびグラフ背景画像の作成者、\n　一二戻 さんのページはこちらです。\nhttp://mid.yu.to/\n\n＊音素材は「WEB WAVE LIB～音と声のOnLine素材集」からお借りしています。\nhttp://www.s-t-t.com/wwl/\n\n＊２次創作やスクリーンショット掲載などはすべて自由です。\n　なお、このプログラムを使用して何らかの損害があった場合、\n　責任は負いかねますのでご了承下さい。\n　基本的に、自己責任の元で使用してください。\n\n＊不都合、要望、感想等ありましたら、是非ともご連絡下さい。\n「とらぶる☆ばぐとらっく」に関する問い合わせ等は全て、\n　整備班 まで。\n\nCopyrightControl 2004-2005 TJ and MaintenanceShop\nAll right reserved.\n",
+            "summary": "",
+            "date_published": "2026-12-18T23:24:59Z",
+            "date_modified": "2026-12-18T23:25:00Z",
+            "authors": [
+                {
+                    "name": "ponapalt",
+                    "url": "https://github.com/ponapalt",
+                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/ponapalt/ponapalt-ghost/releases/download/latest/niseSSP_verHa.nar",
+                    "mime_type": "application/octet-stream",
+                    "title": "niseSSP_verHa.nar",
+                    "size_in_bytes": 124372,
+                    "_ex": {
+                        "download_count": 2
+                    }
+                }
+            ]
+        },
+        {
+            "id": "ponapalt/K3R",
+            "url": "https://github.com/ponapalt/K3R",
+            "title": "K3R",
+            "content_text": "2ndで鳴らした俺達特攻部隊は、タネ切れになりやさぐれたが、\n名無しになって危機を脱出し、地下にもぐった。\nしかし、地下でくすぶっているような俺達じゃあない。\n筋さえ通ればネタ次第、なんでもやってのける命知らず、不可能を可能にしリソース資源を\n浪費する、俺達、特攻野郎Kチーム！\n\n俺は、リーダーばぐとら所長。通称ぽな。\nエンバグとポカミスの名人。\n俺のような天災開発屋でなければ百戦錬磨のつわものどもの下働きは務まらん。\n\n俺はAs'257G。通称あずやん。\n自慢のシェル絵に、スクリプターはみんなイチコロさ。\nハッタリかまして、おにゃのこからおやじ絵まで、何でもそろえてみせるぜ。\n\n私は、楢崎このみ、通称アンテナ娘。 \nチームの紅一点。 \nぶっ飛ばしは、博士とロケットで、お手のもの！ \n\nよおお待ちどう。俺様こそ研究所所長。通称博士。\n怪しい研究の腕は天下一品！\n缶けり？ミミック？だから何。\n\nCouperin。通称大魔神。\n没ネタの天才だ。煽り叩きでもブン殴ってみせらぁ。\nでもエロSSのネタだけはかんべんな。\n\n俺達は、暴走するネタゴーストにあえて挑戦する。\n頼りになる神出鬼没の、特攻野郎 Kチーム！\nゴーストを作りたいときは、いつでも言ってくれ。\n\n\n------------------------------------------------\n■このみ3rd/Reloaded■\n　 By : 特攻野郎Kチーム\n------------------------------------------------\n\n■これは何？\n\n「伺か」またはその互換処理系上で動作するキャラクターデータ、通称「ゴースト」です。\nSSP・CROWなどで動作します。\n\n\n■動作必須／推奨環境\n\n必須：「伺か」またはその互換処理系\n推奨：SSP最新版／CROW最新版\n\n\n■その他\n\n・絵描き：ut1 (As'257G)\n　http://ut1.shillest.net/\n\n・ネタ一部：Le petit-rien (Couperin)\n\n・雑用係：SSP BUGTRAQ\n　http://ssp.shillest.net/\n\n\n■謝辞\n\n・扱いやすく拡張性のある汎用栞「文」の作者umeiciさん。\n　http://umeici.hp.infoseek.co.jp/etcetera/\n\n・フリーパーツ「まんぷー」の作者、watさん。\n　http://rottenheaven.at.infoseek.co.jp/\n　http://watwhat.hp.infoseek.co.jp/\n\n・文関連情報wiki「文屋」の関係者の皆さん。\n　http://emily.nanika.jp/specwiki/\n\n・ネタの種が沢山転がる、SSTP Bottleの参加者の皆さん。\n　http://bottle.mikage.to/\n\n……に、謝辞を。\n\n",
+            "summary": "",
+            "date_published": "2026-12-18T22:49:01Z",
+            "date_modified": "2026-12-18T22:49:02Z",
+            "authors": [
+                {
+                    "name": "ponapalt",
+                    "url": "https://github.com/ponapalt",
+                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/ponapalt/K3R/releases/download/latest/K3R.nar",
+                    "mime_type": "application/octet-stream",
+                    "title": "K3R.nar",
+                    "size_in_bytes": 1960282,
                     "_ex": {
                         "download_count": 4
+                    }
+                }
+            ]
+        },
+        {
+            "id": "ponapalt/syoko",
+            "url": "https://github.com/ponapalt/syoko",
+            "title": "syoko",
+            "content_text": "------------------------------------------------\n■レジ打ちファイター翔子■\n　 By : 翔子開発チーム\n------------------------------------------------\n\n■これは何？\n\n「伺か」またはその互換処理系上で動作するキャラクターデータ、通称「ゴースト」です。\nSSP・CROWなどで動作します。\n\n\n■動作必須／推奨環境\n\n必須：「伺か」またはその互換処理系\n推奨：SSP最新版／CROW最新版\n\n\n■その他\n\n・配布元／連絡先：にゃごな声溜め\n　http://www6.airnet.ne.jp/nyago/\n\n・サポート：SSP BUGTRAQ\n　http://shillest.net/home/syoko/\n\n\n■謝辞\n\n・扱いやすく拡張性のある汎用栞「文」の作者umeiciさん。\n　http://members.jcom.home.ne.jp/umeici/\n\n・フリーパーツ「まんぷー」の作者、watさん。\n　http://rottenheaven.at.infoseek.co.jp/\n　http://watwhat.hp.infoseek.co.jp/\n\n・ネタの種が沢山転がる、SSTP Bottleの参加者の皆さん。\n　http://bottle.mikage.to/\n\n……に、謝辞を。\n\n",
+            "summary": "",
+            "date_published": "2026-12-18T12:35:55Z",
+            "date_modified": "2026-12-18T12:35:56Z",
+            "authors": [
+                {
+                    "name": "ponapalt",
+                    "url": "https://github.com/ponapalt",
+                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/ponapalt/syoko/releases/download/latest/syoko.nar",
+                    "mime_type": "application/octet-stream",
+                    "title": "syoko.nar",
+                    "size_in_bytes": 1738991,
+                    "_ex": {
+                        "download_count": 3
+                    }
+                }
+            ]
+        },
+        {
+            "id": "ponapalt/merry_folklore",
+            "url": "https://github.com/ponapalt/merry_folklore",
+            "title": "merry_folklore",
+            "content_text": "メリーさんの電話\nCopyright (C) 2012- SSPBT/GL09研 Team \"あなたの画面に居るの\"\n\nhttp://ssp.shillest.net/\nponapalt@shillest.net\n\n-------------------------------------------------\n\nこのゴーストの\nghost/master/\n以下のスクリプトはすべて自由に利用できます。\nゴースト製作の参考にしていただければ幸いです。\n\n\nPowered by \"あやりりす\" and \"あやりりすEX\" Library.\n\n-------------------------------------------------\n\nディレクター兼雑用係\n　ぽな@ばぐとら\n\nシェル担当\n　帽子屋　http://mad-hatter.silk.to/\n\nゴースト担当主力\n　くーぷらん　http://lingerie.shillest.net/\n　水無月　藍　http://ryouran.mallotus-villosus.net/\n\n強力な協力\n　茸山亜樹　　http://wota.zbz.bz/\n　mkbt　　　　http://wei.xxxxxxxx.jp/\n　小春　　　　http://cohal.sakura.ne.jp/\n　朝倉うきは　http://exp.boy.jp/\n　神夜みゅん　http://colorbox.saloon.jp/\n　とてちてた　http://kuragegondora.pa.land.to/\n　あんきも　　twitter:ankimopi\n　ラント　　　http://phasepit.cs.land.to/\n\n-------------------------------------------------\n\nゴースト著作権意識についての質問\n\n○ [1.ゴーストダウンロードページに直接リンクされる]\n○ [2.ゴーストのネタバレをされる]\n× [3.ゴーストに対し批判的な意見を言われる]\n◎ [4.二次創作物の配布をされる(HP素材フリー配布、同人誌販売等)]\n○ [5.原作の設定と大きくかけ離れた二次創作をされる]\n△ [6.18禁二次創作をされる] R-18G不可\n◎ [7.追加シェル、バルーン等を配布される]\n× [8.マスターシェル、バルーン等を改変したものを配布される]（7がOKの人のみ）\n○ [9.トークをウェブ上に転載]\n○ [++.スクリーンショットの転載]\n× [10.マスターシェルを素材(掲示板のアイコンなど)として使用]\n○ [11.ゴーストアーカイブへの直リンク]\n○ [12.公開中ゴーストをウェブ上で再配布]\n○ [13.配布終了したゴーストをウェブ上で再配布]\n△ [14.中身を改変した上でウェブ上で再配布] /shell/master/ 以下を除き可\n○ [15.ゴーストの同人誌収録]\n△ [16.ゴーストの商業誌収録] 要許諾 ponapalt [at] shillest.net まで。よほどの理由がない限りOK。\n\n",
+            "summary": "",
+            "date_published": "2026-12-18T12:11:43Z",
+            "date_modified": "2026-12-18T12:11:43Z",
+            "authors": [
+                {
+                    "name": "ponapalt",
+                    "url": "https://github.com/ponapalt",
+                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/ponapalt/merry_folklore/releases/download/latest/merry_denwa.nar",
+                    "mime_type": "application/octet-stream",
+                    "title": "merry_denwa.nar",
+                    "size_in_bytes": 36641,
+                    "_ex": {
+                        "download_count": 2
+                    }
+                }
+            ]
+        },
+        {
+            "id": "ponapalt/mobilemaster",
+            "url": "https://github.com/ponapalt/mobilemaster",
+            "title": "mobilemaster",
+            "content_text": "the \"MobileMaster\"\nCopyright (C) 2006- SSPBT/GL04研 / Cherry Pot\n\nhttp://ssp.shillest.net/\nponapalt@shillest.net\n\n-------------------------------------------------\n\nフリーシェル 「窗子」（MADOKO）を改変の上使用しています。\nhttp://cherrypot.myweb.hinet.net/\n\nこのゴーストの\nghost/master/\n以下のスクリプトはすべて自由に利用できます。\nゴースト製作の参考にしていただければ幸いです。\n\n\nPowered by \"あやりりす\" Library.\n\n着せ替えで眼鏡とアンテナの両方を実装するとMiSP規格\n準拠になります。型番：MiSP-[sDA](btq) \"MARI\"\n\n-------------------------------------------------\n\n同梱バルーン \"switch_L\" は、Wiz★さん作成のものを\n許可を得て添付したものです。\n素敵なバルーンを作成してくださったWiz★さんに感謝。\n\n＃もっとも、ばぐとらから依頼したものだったりしますが！\n\n-------------------------------------------------\n\nメニュー等のバルーンは、Silk Iconsを使っています。\nバルーンに表示可能なようにちょっと改造してますが…\n\nhttp://www.famfamfam.com/lab/icons/silk/\n\n-------------------------------------------------\n\nゴースト著作権意識についての質問\n\n○ [1.ゴーストダウンロードページに直接リンクされる]\n○ [2.ゴーストのネタバレをされる]\n○ [3.ゴーストに対し批判的な意見を言われる]\n◎ [4.二次創作物の配布をされる(HP素材フリー配布、同人誌販売等)]\n○ [5.原作の設定と大きくかけ離れた二次創作をされる]\n○ [6.18禁二次創作をされる]\n◎ [7.追加シェル、バルーン等を配布される]\n○ [8.マスターシェル、バルーン等を改変したものを配布される]（7がOKの人のみ）元は改変可フリーシェルです\n○ [9.トークをウェブ上に転載]\n○ [++.スクリーンショットの転載]\n△ [10.マスターシェルを素材(掲示板のアイコンなど)として使用] 「フリーシェルとして」利用可なのでシェル作者様に聞いてください。\n○ [11.ゴーストアーカイブへの直リンク]\n○ [12.公開中ゴーストをウェブ上で再配布]\n○ [13.配布終了したゴーストをウェブ上で再配布]\n○ [14.中身を改変した上でウェブ上で再配布]\n○ [15.ゴーストの同人誌収録]\n△ [16.ゴーストの商業誌収録] 要許諾 ponapalt [at] shillest.net まで。よほどの理由がない限りOK。\n\n",
+            "summary": "",
+            "date_published": "2026-12-18T08:11:09Z",
+            "date_modified": "2026-12-18T08:11:09Z",
+            "authors": [
+                {
+                    "name": "ponapalt",
+                    "url": "https://github.com/ponapalt",
+                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/ponapalt/mobilemaster/releases/download/latest/mobilemaster-balloon.nar",
+                    "mime_type": "application/octet-stream",
+                    "title": "mobilemaster-balloon.nar",
+                    "size_in_bytes": 10407,
+                    "_ex": {
+                        "download_count": 2
+                    }
+                }
+            ]
+        },
+        {
+            "id": "ponapalt/emily4",
+            "url": "https://github.com/ponapalt/emily4",
+            "title": "emily4",
+            "content_text": "Emily/Phase4.5\nCopyright (C) 2004- Emily/Phase4.5 Project.\n\nhttp://ssp.shillest.net/\n\nEmily/Phase4.5（ghost/emily4フォルダ以下）は\nhttps://creativecommons.org/licenses/by-nc/4.0/deed.ja\n以上の条件のもとで配布されています。\n\n------------------------------------------\n\nSSPの初期リリースから数年経って、えみりぃ／エミリもお姉さんになりました。\nなんだかいろいろ成長したようですが、中身はやっぱり……\n\n・Emily　（エミリ／えみりぃ）\n\nたぶん人間でいう0x10才くらい。\nSSPのナビゲーターを任せられ、なんだか神妙に仕事をこなしていますが……\n火の属性を持ち、昔から炎系の魔法が使えます。……実用的といえるレベルなのかどうかはさておき。\nサツマイモ系が好き。特に冬は焼き芋。\n\n・Teddy　（テディ／くまじゃない）\n\n年齢不詳。\nちょっと前まではなんだか能力のある火ネズミという種族だった ら し い が、最近ではすっかり相棒のツッコミ役が型にはまってしまった。\nおつまみの類いが好きな渋い好み。\n\n・Emilio　（エミリオ）\n\nたぶん人間でいう0x0A才くらい。\nひどい姉を持って幾星霜、いいかげん食傷気味のようですが……\n見てくれと性格の割りに、好きなものはプリン。\n\n------------------------------------------\n\n何かSSPで気になることがあったら、彼女／彼らに尋ねてみてください。\nきっと、なんだかたよりない答えが返ってくることでしょう。\n※注意：マトモなヘルプがほしいひとはヘルプファイルを見てネ！\n\n------------------------------------------\n\nエミリの開発にあたり、以下の人にお世話になってます。\n多謝。多謝。多謝。減点。\n\nShell/Balloon Operator \n  FA-X\n  猫吠崎シキ(黒板フリーパーツ)\n\nGhost Operator - \"GL03研\" \n  青いの\n  青葉のぞみ - エミリオ担当\n  葦野 香\n  アラタ\n  ウエ紙\n  和音\n  Couperin\n  蔵龍\n  黒羽龍矢\n  殊海夕音 - 技術支援(自動化ツールその他)\n  小春\n  さとー - 技術系/ヘニホホホー\n  ししゃも屋\n  ぜろでばいど\n  ちに\n  智犬\n  謎の人 - テディ部長\n  Hiro.S\n  fifth moon\n  またく\n  水無月藍\n  柳凪\n  れぶるん\n  美間坂 わかば?\n\nSSTP BOTTLErs\n\nPowered by にしき的フォント：\nhttp://hwm3.gyao.ne.jp/shiroi-niwatori/\n\n-------------------------------------------------\n\nゴースト著作権意識についての質問\n\nCC by-nc適用のため、ほとんどが無条件許可になります。\n\n○ [1.ゴーストダウンロードページに直接リンクされる]\n○ [2.ゴーストのネタバレをされる]\n○ [3.ゴーストに対し批判的な意見を言われる]\n◎ [4.二次創作物の配布をされる(HP素材フリー配布、同人誌販売等)]\n○ [5.原作の設定と大きくかけ離れた二次創作をされる]\n○ [6.18禁二次創作をされる]\n◎ [7.追加シェル、バルーン等を配布される]\n○ [8.マスターシェル、バルーン等を改変したものを配布される]（7がOKの人のみ）\n○ [9.トークをウェブ上に転載]\n○ [++.スクリーンショットの転載]\n○ [10.マスターシェルを素材(掲示板のアイコンなど)として使用]\n○ [11.ゴーストアーカイブへの直リンク]\n○ [12.公開中ゴーストをウェブ上で再配布]\n○ [13.配布終了したゴーストをウェブ上で再配布]\n○ [14.中身を改変した上でウェブ上で再配布]\n○ [15.ゴーストの同人誌収録]\n△ [16.ゴーストの商業誌収録] 要許諾 ponapalt [at] shillest.net まで。よほどの理由がない限りOK。\n\n",
+            "summary": "",
+            "date_published": "2026-12-18T07:10:07Z",
+            "date_modified": "2026-12-18T07:10:08Z",
+            "authors": [
+                {
+                    "name": "ponapalt",
+                    "url": "https://github.com/ponapalt",
+                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/ponapalt/emily4/releases/download/latest/emily4-balloon.nar",
+                    "mime_type": "application/octet-stream",
+                    "title": "emily4-balloon.nar",
+                    "size_in_bytes": 59026,
+                    "_ex": {
+                        "download_count": 2
+                    }
+                }
+            ]
+        },
+        {
+            "id": "ponapalt/DE10_3001",
+            "url": "https://github.com/ponapalt/DE10_3001",
+            "title": "DE10_3001",
+            "content_text": "# とらふぃっく☆とれいん\n\n**本格的？鉄道擬人化ゴースト**\n\n![とらふぃっく☆とれいん](thumbnail.png)\n\n## ダウンロード\n\n最新版の nar ファイルをダウンロードして、SSP にドラッグ＆ドロップしてください。\n\n- **[最新版 (DE10_3001.nar) をダウンロード](https://github.com/ponapalt/DE10_3001/releases/latest/download/DE10_3001.nar)**\n- [Releases ページ](https://github.com/ponapalt/DE10_3001/releases/latest)\n\n## 諸元\n\n製造：ばぐとら研究所 鉄道事業部 自立広帯域情報基盤準備室  \n<http://ssp.shillest.net/railway.html>\n\n2042年4月改造\n\n車体設計：第18戦技研 <http://dai18sengiken.web.fc2.com/>\n\n|  | DE10 3001（ラーシェ） | DD16 303（ティセ） |\n|---|---|---|\n| 形式 | DE10 3001 | DD16 303 |\n| 製造年(落成日) | 1971年12月6日 | 1972年5月18日 |\n| 自重 | 65kg | 48kg |\n| 換算両数 | 積車6.5 空車6.0 | 積車3.5 空車3.5 |\n\n- **全検**：2012年4月 ばぐとら研究所\n- **保安装置**：\n  - ATS-SF\n  - ATS-Packet(Pkt)\n  - DF-NetworkATS(Dfn)\n  - G-System\n  - ATSC(自動列車失言取締装置)\n\n## ゴースト著作権意識についての質問\n\n◎ は歓迎、○ は可、△ は条件付き、× は不可です。\n\n| 番号 | 内容 | 可否 | 備考 |\n|:-:|---|:-:|---|\n| 1 | ゴーストダウンロードページに直接リンクされる | ○ | |\n| 2 | ゴーストのネタバレをされる | ○ | |\n| 3 | ゴーストに対し批判的な意見を言われる | ○ | |\n| 4 | 二次創作物の配布をされる(HP素材フリー配布、同人誌販売等) | ◎ | |\n| 5 | 原作の設定と大きくかけ離れた二次創作をされる | ○ | |\n| 6 | 18禁二次創作をされる | △ | R-18G不可 |\n| 7 | 追加シェル、バルーン等を配布される | ◎ | |\n| 8 | マスターシェル、バルーン等を改変したものを配布される | ○ | 7がOKの人のみ |\n| 9 | トークをウェブ上に転載 | ○ | |\n| ++ | スクリーンショットの転載 | ○ | |\n| 10 | マスターシェルを素材(掲示板のアイコンなど)として使用 | ○ | |\n| 11 | ゴーストアーカイブへの直リンク | ○ | |\n| 12 | 公開中ゴーストをウェブ上で再配布 | ○ | |\n| 13 | 配布終了したゴーストをウェブ上で再配布 | ○ | |\n| 14 | 中身を改変した上でウェブ上で再配布 | × | |\n| 15 | ゴーストの同人誌収録 | ○ | |\n| 16 | ゴーストの商業誌収録 | ○ | できればどこに載ったか教えてください。喜びます。 |\n",
+            "summary": "",
+            "date_published": "2026-12-18T03:50:59Z",
+            "date_modified": "2026-12-18T03:51:00Z",
+            "authors": [
+                {
+                    "name": "ponapalt",
+                    "url": "https://github.com/ponapalt",
+                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/ponapalt/DE10_3001/releases/download/latest/DE10_3001.nar",
+                    "mime_type": "application/octet-stream",
+                    "title": "DE10_3001.nar",
+                    "size_in_bytes": 29798312,
+                    "_ex": {
+                        "download_count": 2
                     }
                 }
             ]
@@ -99,7 +363,7 @@
                     "title": "bonsyou.nar",
                     "size_in_bytes": 2784565,
                     "_ex": {
-                        "download_count": 2
+                        "download_count": 6
                     }
                 }
             ]
