@@ -225,23 +225,105 @@ UGMの使用するポート番号を変更できます（デフォルト：8000�
 			<aside class="readme" aria-label="tmidi_msg">
 				<h4>readme</h4>
 <pre>
+# TMIDI Messages 插件
 
-&lt;?xml version=&#34;1.0&#34; encoding=&#34;utf-8&#34;?&gt;
-&lt;!DOCTYPE html PUBLIC &#34;-//W3C//DTD XHTML 1.0 Strict//EN&#34;
- &#34;http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd&#34;&gt;
-&lt;html&gt;
-  &lt;head&gt;
-    &lt;title&gt;503 Backend.max_conn reached&lt;/title&gt;
-  &lt;/head&gt;
-  &lt;body&gt;
-    &lt;h1&gt;Error 503 Backend.max_conn reached&lt;/h1&gt;
-    &lt;p&gt;Backend.max_conn reached&lt;/p&gt;
-    &lt;h3&gt;Error 54113&lt;/h3&gt;
-    &lt;p&gt;Details: cache-hhr-khhr2060050-HHR 1798181469 495757541&lt;/p&gt;
-    &lt;hr&gt;
-    &lt;p&gt;Varnish cache server&lt;/p&gt;
-  &lt;/body&gt;
-&lt;/html&gt;
+&gt; [English README](README.en.md)
+
+将 TMIDI Player 连接到 SSP 桌面角色的 PLUGIN/2.0 插件，通过 DDE 实时传递播放信息。
+
+当 TMIDI Player 开始播放 MIDI 文件时，插件自动检测并注入 Sakura Script，让角色说出当前曲目信息。
+
+## 前情提要
+
+TMIDI Player 自 **ver.3.8.1**（2001 年）起搭载了 SSTP 客户端功能，可在演奏开始时向伪春菜发送曲名。但该功能使用的是**同步阻塞**模式的 Winsock，一旦连接超时就会卡住演奏；加上 SSP / 伪春菜协议历经多年更新，TMIDI 的内置 SSTP 已在现代环境下失效。
+
+本插件以 **DDE + PLUGIN/2.0** 方案替代原有的 TCP/SSTP 通路：
+- **DDE** 与 TMIDI 通信，获取播放状态和曲目信息（TMIDI 至今仍保留完整的 DDE 服务）
+- **PLUGIN/2.0** 将脚本直接注入 SSP，无需网络连接、无超时阻塞
+
+## 功能
+
+- **零配置 DDE 检测** — 自动发现所有正在运行的 TMIDI Player 实例
+- **多实例支持** — 同时跟踪所有运行中的 TMIDI Player 实例
+- **暂停/恢复不误报** — 仅在首次播放或停止后重新播放时触发
+- **自动重连** — TMIDI 重启后静默恢复连接
+- **模板可自定义** — 编辑 `sstp_sample.txt` 修改播报内容
+
+## 运行环境
+
+- **TMIDI Player**（DDE 服务名：`TMIDI`）
+- **SSP**（Sakura Script Player），需加载人格
+- **Windows**（DDE 使用系统 ANSI 代码页）
+
+## 安装方法
+
+从 Release 中下载最新版本提供的 NAR 文件。
+
+- **安装方案 1**：打开 SSP，将 NAR 文件拖入，点击确定覆盖
+
+- **安装方案 2**：将 NAR 文件的默认打开方式设为 SSP，双击运行，点击确定覆盖
+
+- **安装方案 3**：将 NAR 文件的后缀名改为 `.zip`，解压覆盖到 `SSP/plugin/tmidi_msg` 目录下
+
+```
+SSP/
+  plugin/
+    tmidi_msg/
+      descript.txt
+      install.txt
+      message.chinese.txt
+      message.english.txt
+      message.japanese.txt
+      sstp_sample.txt
+      tmidi_msg.dll
+```
+
+安装完成后，在 TMIDI Player 中播放 MIDI 文件，角色便会说出曲目信息。
+
+## 模板配置
+
+编辑 `sstp_sample.txt` 自定义播报内容。格式与 TMIDI Player 原生 `sstp_sample.txt` 类似，可直接沿用原有配置（**注意：`$target` 和 `$module` 不被支持**）。
+
+`sstp_sample.txt` 支持检测 WRD 类型，插件根据播放文件自动选择：
+
+| 节区         | 触发条件                        |
+|--------------|---------------------------------|
+| `#MIMPIWRD`  | 存在同名的 `.wrd` 或 `.dv` 文件 |
+| `#SherryWRD` | 存在同名的 `.sry` 文件          |
+| `#NeoWRD`    | 播放文件自身扩展名为 `.neo`     |
+| `#NoWRD`     | 未检测到以上任何 WRD（默认）    |
+
+### 模板变量
+
+| 变量      | 替换值     |
+|-----------|------------|
+| `$title`  | 曲目标题   |
+| `$format` | 文件格式   |
+
+## 工作原理
+
+```
+TMIDI Player ──DDE──▶ tmidi_msg.dll ──PLUGIN/2.0──▶ SSP ──Sakura Script──▶ Ghost
+```
+
+- 使用 **DDEML**（`APPCLASS_STANDARD`）建立持久会话
+- 通过 `OnSecondChange` 每秒轮询 `getstatus`
+- 检测到状态为 `&#34;play&#34;` 且文件名与上次不同时，通过 `gettitle` 获取标题并注入脚本
+- DDE 字符串使用 `CP_WINUNICODE`，数据交换使用 `CF_TEXT` + 系统 ANSI 代码页
+
+已知问题：如果在 SSP 插件的定时器周期内（最短 1 秒）快速停止再重新播放同一个文件，或不停止直接重新打开同一个文件，插件不会检测到文件名变更，因此无法触发对话（不过我想应该没人会这么做吧）。
+
+## 编译
+
+```bash
+cl /LD /O2 /MT /Fe:tmidi_msg.dll tmidi_msg.cpp user32.lib shell32.lib
+```
+
+需要 MSVC（`cl.exe`）。SSP 是 32 位程序，请使用 x86 工具链编译（如 `vcvars32.bat`）。生成单个 `tmidi_msg.dll`。
+
+## 许可证
+
+原始 TMIDI Player 许可证详见 `readme.txt`。插件代码可自由使用和修改。
 </pre>
 			</aside>
 		</article>
@@ -264,16 +346,68 @@ UGMの使用するポート番号を変更できます（デフォルト：8000�
 			<aside class="readme" aria-label="stampcollection">
 				<h4>readme</h4>
 <pre>
-# プラグイン「スタンプ帳」
 
-[postic](http://navy.nm.land.to/post/)で配布されていたプラグイン「スタンプ帳」について、再配布・改変可の記載があったためYAYA-shioriプロジェクトに収容しました。以降ちびちびとメンテナンスする予定です。
+スタンプ帳　version 1.4.1
 
-## [ダウンロード](https://github.com/YAYA-shiori/stampcollection/releases/latest/download/stampcollection.nar)
+これはゴーストのスタンプを収集するSSP専用プラグインです。
+あまり古すぎるSSPには対応していません。
 
-- [本来のreadme](readme.txt)
-- [ゴースト作者向け対応解説](sample.txt)
-- [対応ゴーストリスト](http://www10.atwiki.jp/postic/pages/13.html)
 
+最初はまっさらなスタンプ帳があるだけです。
+対応しているゴーストから押してもらってください。
+スタンプを押してもらえるゴースト一覧はこちらです。
+ &gt; http://www10.atwiki.jp/postic/pages/13.html
+
+
+スタンプはゴースト一体につき一つまでです。
+貰える条件はそのゴーストによって違います。
+出会ってすぐにあっさり押して貰えるかもしれませんし、なかなか貰えないかもしれません。
+
+押してもらったスタンプは
+右クリックメニュー＞プラグイン＞スタンプ帳
+で確認できます。
+小さいバルーンでは上手く表示されません（対応法考え中）
+
+よくわからない方はこちらの解説が詳しいのでぜひ。
+http://d.hatena.ne.jp/hinoharu/20080507#1210173143
+
+
+
+
+ほか、細かいこと。
+
+■スタンプを削除する
+スタンプは追加、上書きされるだけで削除はできません。
+どうしても一旦初期化させたい場合はゴーストが起動していない状態でssp.exeと同じ位置に存在する「plugin」内「stampcollection」フォルダを開き、「YAYA_variable.cfg.ays」を削除すれば元のスタンプが1つもない状態に戻ります。
+
+■スタンプをバックアップする、他のSSPに移動する
+ssp.exeと同じ位置に存在する「plugin」内「stampcollection」フォルダを、移動先SSPの同じ位置にコピーすると移動できます。
+（スタンプのデータは「YAYA_variable.cfg.ays」と「icon」フォルダの中身全てです）
+バックアップする場合はこのフォルダをどこか別な場所にコピーして保管しておいてください。
+
+■スタンプをネットワーク更新する
+エクスプローラーを開き、「種類」を「プラグイン」にし、スタンプ帳項目右クリックからできます。
+（それ以外の方法もあるのかもしれませんがよくわかりません）
+
+■スタンプ帳プラグインの扱いについて
+再配布・ゴーストに同梱配布可、改変配布可です。
+（2013/12/28　改変配布不可より可に変更））
+
+
+
+謝辞
+
+「整備班 -The Maintenance Shop-」　http://ms.shillest.net/yaya_as.xhtml
+YAYA as PLUGINを使わせていただきました。
+
+「浮子屋本舗」　http://ukiya.sakura.ne.jp/
+正規表現のサンプルを流用させていただきました。
+
+どうもありがとうございました。
+
+
+一次配布元 postic　http://navy.nm.land.to/post/
+メンテナンス https://github.com/YAYA-shiori/stampcollection
 </pre>
 			</aside>
 		</article>
@@ -657,23 +791,39 @@ proxy_ex.dll
 			<aside class="readme" aria-label="SSP-AIVOICE">
 				<h4>readme</h4>
 <pre>
+# A.I.VOICE 送信プラグイン
 
-&lt;?xml version=&#34;1.0&#34; encoding=&#34;utf-8&#34;?&gt;
-&lt;!DOCTYPE html PUBLIC &#34;-//W3C//DTD XHTML 1.0 Strict//EN&#34;
- &#34;http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd&#34;&gt;
-&lt;html&gt;
-  &lt;head&gt;
-    &lt;title&gt;503 Backend.max_conn reached&lt;/title&gt;
-  &lt;/head&gt;
-  &lt;body&gt;
-    &lt;h1&gt;Error 503 Backend.max_conn reached&lt;/h1&gt;
-    &lt;p&gt;Backend.max_conn reached&lt;/p&gt;
-    &lt;h3&gt;Error 54113&lt;/h3&gt;
-    &lt;p&gt;Details: cache-hhr-khhr2060030-HHR 1798181505 2341336831&lt;/p&gt;
-    &lt;hr&gt;
-    &lt;p&gt;Varnish cache server&lt;/p&gt;
-  &lt;/body&gt;
-&lt;/html&gt;
+伺かとA.I.VOICEを連携させるプラグインです。
+
+## 元
+
+このプラグインは[CeVIO-Talker](https://github.com/ambergon/ukagakaPlugin_CeVIO-Talker)をもとに製作されました。
+
+## ライブラリ
+
+- [CSaori Project / proxy_ex](https://github.com/ukatech/csaori/)
+- [Newtonsoft / Json.NET](https://github.com/JamesNK/Newtonsoft.Json)
+- [整備班(SEIBIHAN) / YAYA](https://github.com/YAYA-shiori/yaya-shiori)
+
+## コンパイル（Windows）
+
+- check.cs
+
+```bash
+csc /r:&#34;（AI.Talk.Editor.Api.dllのパス）&#34; /t:exe .\check.cs
+```
+
+- client.cs
+
+```bash
+csc /t:winexe .\client.cs
+```
+
+- server.cs
+
+```bash
+csc /r:&#34;（AI.Talk.Editor.Api.dllのパス）&#34; /r:Newtonsoft.Json.dll /t:winexe .\server.cs
+```
 </pre>
 			</aside>
 		</article>
