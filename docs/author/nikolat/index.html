@@ -441,7 +441,7 @@
 					<dt class="updated">更新日時</dt>
 					<dd class="updated"><time datetime="2023-05-05T22:47:09Z">2023-05-06 07:47:09</time></dd>
 				</dl>
-				<p class="download"><a href="https://github.com/nikolat/ukagaka-simultaneous-interpreter/releases/download/v1.0.1/simultaneous-interpreter.nar" title="https://github.com/nikolat/ukagaka-simultaneous-interpreter/releases/download/v1.0.1/simultaneous-interpreter.nar" rel="nofollow" data-filesize="1338.2" data-download_count="783">download</a></p>
+				<p class="download"><a href="https://github.com/nikolat/ukagaka-simultaneous-interpreter/releases/download/v1.0.1/simultaneous-interpreter.nar" title="https://github.com/nikolat/ukagaka-simultaneous-interpreter/releases/download/v1.0.1/simultaneous-interpreter.nar" rel="nofollow" data-filesize="1338.2" data-download_count="785">download</a></p>
 				<p class="download install"><a href="x-ukagaka-link:type=install&amp;url=https%3A%2F%2Fgithub.com%2Fnikolat%2Fukagaka-simultaneous-interpreter%2Freleases%2Fdownload%2Fv1.0.1%2Fsimultaneous-interpreter.nar" title="https://github.com/nikolat/ukagaka-simultaneous-interpreter/releases/download/v1.0.1/simultaneous-interpreter.nar" rel="nofollow">install</a></p>
 			</div>
 			<aside class="readme" aria-label="ukagaka-simultaneous-interpreter">
@@ -470,23 +470,66 @@ This is a ghost that simultaneously interprets the talk of the ghost beside it.
 			<aside class="readme" aria-label="wallet_of_unyu">
 				<h4>readme</h4>
 <pre>
+========================================================================
+【ソフト名称】Wallet of Unyu
+【 制 作 者 】Don
+【 動作環境 】Windows11 25H2 + SSP/2.7.90
+【 タ イ プ 】「伺か」用プラグイン
+【 取扱種別 】フリーウェア
+【 配布月日 】2023-03-26
+【 配 布 元 】https://nikolat.github.io/
+【  備  考  】後述
+========================================================================
+■概要
 
-&lt;?xml version=&#34;1.0&#34; encoding=&#34;utf-8&#34;?&gt;
-&lt;!DOCTYPE html PUBLIC &#34;-//W3C//DTD XHTML 1.0 Strict//EN&#34;
- &#34;http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd&#34;&gt;
-&lt;html&gt;
-  &lt;head&gt;
-    &lt;title&gt;503 Backend.max_conn reached&lt;/title&gt;
-  &lt;/head&gt;
-  &lt;body&gt;
-    &lt;h1&gt;Error 503 Backend.max_conn reached&lt;/h1&gt;
-    &lt;p&gt;Backend.max_conn reached&lt;/p&gt;
-    &lt;h3&gt;Error 54113&lt;/h3&gt;
-    &lt;p&gt;Details: cache-bur-kbur8200036-BUR 1798300247 3290796927&lt;/p&gt;
-    &lt;hr&gt;
-    &lt;p&gt;Varnish cache server&lt;/p&gt;
-  &lt;/body&gt;
-&lt;/html&gt;
+  UNYUとは、伺かの世界で広く流通している暗号通貨です。
+  昔はゆうかもなか1箱10個入りが1,800UNYUで買えたと伝えられています。
+  これはUNYUを自由に出し入れできるお財布プラグインです。
+
+■一般的な暗号通貨との違い
+
+- 暗号化されていません。取引履歴はセーブファイルに平文で記録されています。
+- 誰でも自由に発行できます。5000兆UNYU欲しい。
+- もちろん日本円その他通貨と交換はできません。
+
+■使用方法
+
+- ウォレットに入金する
+  \![raiseplugin,c58b6320-caf8-11ed-a901-0800200c9a66,OnWalletOfUnyu,set,10000,バイト代だよ！ご苦労さま！]
+  [response]
+  ID: OnWalletOfUnyu
+  Reference0: set
+  Reference1: 10000
+
+- ウォレットから出金する
+  \![raiseplugin,c58b6320-caf8-11ed-a901-0800200c9a66,OnWalletOfUnyu,set,-1800,ゆうかもなか一丁！まいどあり！]
+  [response]
+  ID: OnWalletOfUnyu
+  Reference0: set
+  Reference1: 8200
+
+- 現在の所持金を確認する
+  \![raiseplugin,c58b6320-caf8-11ed-a901-0800200c9a66,OnWalletOfUnyu,get]
+  [response]
+  ID: OnWalletOfUnyu
+  Reference0: get
+  Reference1: 8200
+
+- メニューを開く
+  \![raiseplugin,c58b6320-caf8-11ed-a901-0800200c9a66,OnWalletOfUnyu,menu]
+  [response]
+  ID: OnWalletOfUnyu
+  Reference0: menu
+  Reference1: 8200
+
+- プロパティシステムを使って所持金を表示する
+  %property[pluginlist(c58b6320-caf8-11ed-a901-0800200c9a66).ext.amount]
+
+■更新履歴
+
+2023-03-26  Ver1.0  ・新規作成
+2024-03-09  Ver1.1  ・取引毎にセーブファイルを保存(SSPクラッシュ時の保険)
+2026-03-29  Ver1.2  ・プロパティシステム対応
 </pre>
 			</aside>
 		</article>
@@ -793,23 +836,103 @@ This is a ghost that simultaneously interprets the talk of the ghost beside it.
 			<aside class="readme" aria-label="ukadonyu">
 				<h4>readme</h4>
 <pre>
+========================================================================
+【ソフト名称】うかどんゅう
+【 制 作 者 】Don
+【 動作環境 】Windows11 21H2 + SSP/2.6.27
+【 タ イ プ 】「伺か」用プラグイン
+【 取扱種別 】フリーウェア
+【 配布月日 】2021-11-23
+【 配 布 元 】http://nikolat.starfree.jp/ukadonyu/
+【  備  考  】後述
+========================================================================
+■概要
 
-&lt;?xml version=&#34;1.0&#34; encoding=&#34;utf-8&#34;?&gt;
-&lt;!DOCTYPE html PUBLIC &#34;-//W3C//DTD XHTML 1.0 Strict//EN&#34;
- &#34;http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd&#34;&gt;
-&lt;html&gt;
-  &lt;head&gt;
-    &lt;title&gt;503 Backend.max_conn reached&lt;/title&gt;
-  &lt;/head&gt;
-  &lt;body&gt;
-    &lt;h1&gt;Error 503 Backend.max_conn reached&lt;/h1&gt;
-    &lt;p&gt;Backend.max_conn reached&lt;/p&gt;
-    &lt;h3&gt;Error 54113&lt;/h3&gt;
-    &lt;p&gt;Details: cache-bur-kbur8200084-BUR 1798300275 2565731856&lt;/p&gt;
-    &lt;hr&gt;
-    &lt;p&gt;Varnish cache server&lt;/p&gt;
-  &lt;/body&gt;
-&lt;/html&gt;
+  これは「伺か」で動作するMastodonクライアント機能拡張プラグインです。
+  主に「うかどん」を想定した設計になっていますが、
+  うかどん以外のMastodonサーバーでも動作するはずです(未検証)。
+
+  うかどん
+    https://ukadon.shillest.net/
+
+  単体で動作させることはできません。
+  本体となるベースウェア「SSP」およびインタフェースとなるゴーストを
+  別途ご用意ください。
+
+  ばぐとら研究所
+    http://ssp.shillest.net/
+
+■使用方法
+
+  設定画面にて以下のパラメータを設定してください
+  Access Tokenのパラメータは必須です。
+  設定画面一番下の「get Access Token (open browser)」から
+  認証手続きを行って下さい。
+
+  Access Token        : 認証用パラメータ
+  Server URL          : MastodonのURL
+  TL get interval     : タイムラインおよびリプライを取得し
+                        タスクトレイバルーン通知をする間隔（分）
+  num of post getting : 一度に取得する投稿数
+
+  上部アイコンをクリックすることで以下の動作をします。
+  左から順番に記述します。
+
+  comment       : トゥート用入力バー準備
+  refresh       : 全ての取得情報を更新
+  home          : メインとなるタイムラインを表示
+  local         : ローカルタイムラインを表示
+  notifications : 返信画面を表示
+  conversations : ダイレクトメッセージ画面を表示
+  favourites    : お気に入り画面を表示
+  settings      : 設定画面表示
+  cancel        : バルーンを閉じる
+
+  タイムライン表示中のアイコンについて
+
+  ・ユーザアイコンをクリックすると返信用トゥート入力バーを表示します。
+  ・トップのユーザアイコンの右のアイコンクリックで
+    ブースト確認画面を開きます。
+  ・その右の星アイコンクリックで
+    表示中のトゥートをfavouritesに追加します。
+  ・さらに右の地球アイコンクリックで
+    表示中のトゥートをブラウザで開きます。
+  ・さらに右の鉛筆アイコンクリックで
+    クリップボードにテキストをコピーします。
+
+  Access Tokenについて
+
+  設定画面からAccess Token設定ページをブラウザで開くことが出来ます。
+  うかどんにアクセスして認証が完了すると必要なパラメータが表示されますので、
+  設定画面から入力してください。
+
+  うかどん以外のサーバーで利用する場合は自分でAccess Tokenを用意する必要があります。
+  参考: https://ouvill.net/from_twitter_to_mastdon/#i-4
+  また、設定画面にてServer URLを自分が利用しているMastodonサーバーのURLに
+  変更してください。
+
+■更新履歴
+
+2021-11-23  Ver0.1  ・新規作成
+2021-11-24  Ver1.0  ・正式版公開
+2021-11-28  Ver1.1  ・ローカルタイムライン追加(認証不要)
+2021-11-29  Ver1.2  ・改行を改良
+2021-12-01  Ver1.3  ・スタンプを大きく表示
+                    ・添付画像を表示
+2021-12-04  Ver1.4  ・&#34;&amp;apos;&#34; を &#34;&#39;&#34; に変換
+2021-12-12  Ver1.5  ・新バージョンの更新通知時にNARを直接ダウンロードできるようにした
+2021-12-15  Ver1.6  ・透過っぽい絵文字は可能な限り透過表示にした
+                      アイコン画像の変更、レイアウト変更
+2022-01-30  Ver1.7  ・API Proxyを廃止し、直接Mastodonサーバーにアクセスするようにした
+                      ※うかどん以外のMastodonサーバーでも使えるようになりました
+2022-02-27  Ver1.8  ・日本語以外の環境で正常に起動できない不具合を修正
+                      display name が未設定の場合に投稿できない不具合を修正
+2022-02-27  Ver1.9  ・display name が未設定のuserのトゥートは代わりにusernameを表示するよう変更
+2022-03-02  Ver2.0  ・非同期処理の不安定化によるエラーの抑制
+                    ・オフライン時にベースウェアをクラッシュさせてしまう不具合を修正
+2022-08-04  Ver2.1  ・バルーン幅の取得に失敗した際にレイアウトをキャッシュしないように変更
+2023-01-19  Ver2.2  ・新バージョンの更新通知時メニューからNARを直接ダウンロードを廃止
+                    ・新バージョンの更新通知時メニューからネットワーク更新を追加
 </pre>
 			</aside>
 		</article>
@@ -1098,23 +1221,59 @@ D. 以上の３項は、ソース・実行バイナリの双方に適用され�
 			<aside class="readme" aria-label="crawler_uploader">
 				<h4>readme</h4>
 <pre>
+========================================================================
+【ソフト名称】クローラ＆ロダ
+【 制 作 者 】Don
+【 動作環境 】Windows11 22H2 + SSP/2.6.15
+【 タ イ プ 】「伺か」用ゴースト
+【 取扱種別 】フリーウェア
+【 配布月日 】2011/04/16
+【 配 布 元 】https://nikolat.github.io/
+【  備  考  】後述
+========================================================================
+■概要
 
-&lt;?xml version=&#34;1.0&#34; encoding=&#34;utf-8&#34;?&gt;
-&lt;!DOCTYPE html PUBLIC &#34;-//W3C//DTD XHTML 1.0 Strict//EN&#34;
- &#34;http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd&#34;&gt;
-&lt;html&gt;
-  &lt;head&gt;
-    &lt;title&gt;503 Backend.max_conn reached&lt;/title&gt;
-  &lt;/head&gt;
-  &lt;body&gt;
-    &lt;h1&gt;Error 503 Backend.max_conn reached&lt;/h1&gt;
-    &lt;p&gt;Backend.max_conn reached&lt;/p&gt;
-    &lt;h3&gt;Error 54113&lt;/h3&gt;
-    &lt;p&gt;Details: cache-bur-kbur8200064-BUR 1798300279 80279634&lt;/p&gt;
-    &lt;hr&gt;
-    &lt;p&gt;Varnish cache server&lt;/p&gt;
-  &lt;/body&gt;
-&lt;/html&gt;
+  これは「伺か」互換ベースウェア「SSP」で動作するゴーストです。
+  動作には.NET Framework 2.0以上が必要となります。
+
+  \0妹: ゴーストのネットワーク更新を捕捉する仕事をしている
+  \1姉: NARを預かり、ネットワーク更新をサポートする仕事をしている
+
+■ライセンス
+
+  以下のモジュールおよびフリーシェル・画像素材を使用させて頂いております。
+  ありがとうございます。
+
+  D.N.Proxy
+    narをアップするところ
+      (配布元消失)
+
+  フリーシェル「mof」
+    パン耳手帳
+      (配布元消失)
+
+  browser-logos
+    https://github.com/alrra/browser-logos
+
+  上記以外のテキストファイル、辞書ファイルの類いは、
+  すべてNYSDLに基づき自由に利用できるものとします。
+
+************************************************************************
+NYSDL Version 0.9982
+A. この文書は Everyone&#39;sDocument です。この文書を手にした一人一人が、
+   ご自分の書いた文章を扱うのと同じように、自由に利用することが出来ます。
+
+  A-1. 作者からは使用料等を要求しません。
+  A-2. 有料無料や媒体の如何を問わず、自由に転載できます。
+  A-3. いかなる種類の改変を加えても構いません。
+  A-4. この文書を変更や引用した文書は、あなたのものになります。
+       公開する場合は、あなたの名前の下で行って下さい。
+
+B. この文章を利用することによって生じた損害等について、著作者は
+   責任を負わないものとします。各自の責任においてご利用下さい。
+
+C. 著作者人格権はDonに帰属します。著作権は放棄します。
+************************************************************************
 </pre>
 			</aside>
 		</article>
@@ -1137,23 +1296,71 @@ D. 以上の３項は、ソース・実行バイナリの双方に適用され�
 			<aside class="readme" aria-label="ukagaka-party-parrot">
 				<h4>readme</h4>
 <pre>
+========================================================================
+【ソフト名称】Party Parrot
+【 制 作 者 】Don
+【 動作環境 】Windows11 22H2 + SSP/2.6.19
+【 タ イ プ 】「伺か」用ゴースト
+【 取扱種別 】フリーウェア
+【 配布月日 】2021/10/09
+【 配 布 元 】https://nikolat.github.io/
+【  備  考  】後述
+========================================================================
+■概要
 
-&lt;?xml version=&#34;1.0&#34; encoding=&#34;utf-8&#34;?&gt;
-&lt;!DOCTYPE html PUBLIC &#34;-//W3C//DTD XHTML 1.0 Strict//EN&#34;
- &#34;http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd&#34;&gt;
-&lt;html&gt;
-  &lt;head&gt;
-    &lt;title&gt;503 Backend.max_conn reached&lt;/title&gt;
-  &lt;/head&gt;
-  &lt;body&gt;
-    &lt;h1&gt;Error 503 Backend.max_conn reached&lt;/h1&gt;
-    &lt;p&gt;Backend.max_conn reached&lt;/p&gt;
-    &lt;h3&gt;Error 54113&lt;/h3&gt;
-    &lt;p&gt;Details: cache-bur-kbur8200080-BUR 1798300282 3450748211&lt;/p&gt;
-    &lt;hr&gt;
-    &lt;p&gt;Varnish cache server&lt;/p&gt;
-  &lt;/body&gt;
-&lt;/html&gt;
+  PARTY OR DIE
+
+□キャラクタを追加する
+
+  追加キャラクタはサプリメント形式で配布されています。
+  https://github.com/nikolat/ukagaka-party-parrot/releases
+
+□キャラクタを削除する
+
+  つまみ上げて十分な高さから落としてください。
+
+□常に手前に表示
+
+  「t」キーで切り替え可能です。
+
+■ライセンス
+
+□SHIORIとして「灯」を使用しています。
+
+    夜天燈火
+      http://le.silk.to/
+
+□SAORIとして「HandUtil.dll」を使用しています。
+
+    浮子屋本舗
+      http://ukiya.sakura.ne.jp/
+
+□SAORIとして「ccpuid.dll」を使用しています。
+
+    csaori
+      https://github.com/ukatech/csaori
+
+□SAORIとして「TexasHoldemUtil.dll」を使用しています。
+
+    いろいろ置いておく場所
+      https://tatakinov.github.io/
+
+□シェルおよびアイコンに以下のサイトの画像を利用しています。
+
+    Cult of the Party Parrot
+      https://cultofthepartyparrot.com/
+
+□上記以外のテキストファイル、辞書ファイルの類いについて
+
+  著作者人格権はDonに帰属します。
+
+    すくりや
+      https://nikolat.github.io/
+
+  ライセンスは「CC0 1.0 Universal」です。
+
+    Creative Commons - CC0 1.0 Universal
+      http://creativecommons.org/publicdomain/zero/1.0/
 </pre>
 			</aside>
 		</article>
@@ -1331,22 +1538,42 @@ https://huggingface.co/spaces/PaddlePaddle/ERNIE-ViLG
 				<h4>readme</h4>
 <pre>
 
-&lt;?xml version=&#34;1.0&#34; encoding=&#34;utf-8&#34;?&gt;
-&lt;!DOCTYPE html PUBLIC &#34;-//W3C//DTD XHTML 1.0 Strict//EN&#34;
- &#34;http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd&#34;&gt;
-&lt;html&gt;
-  &lt;head&gt;
-    &lt;title&gt;503 Backend.max_conn reached&lt;/title&gt;
-  &lt;/head&gt;
-  &lt;body&gt;
-    &lt;h1&gt;Error 503 Backend.max_conn reached&lt;/h1&gt;
-    &lt;p&gt;Backend.max_conn reached&lt;/p&gt;
-    &lt;h3&gt;Error 54113&lt;/h3&gt;
-    &lt;p&gt;Details: cache-bur-kbur8200147-BUR 1798300292 3788668932&lt;/p&gt;
-    &lt;hr&gt;
-    &lt;p&gt;Varnish cache server&lt;/p&gt;
-  &lt;/body&gt;
-&lt;/html&gt;
+■概要
+
+  ゴースト「雀々BARIBARI」用バルーン「雀卓用透明バルーン」
+
+  雀々BARIBARI
+    https://github.com/nikolat/jong-bari
+
+  追加シェル「standard」と一緒に使うことを想定しています。
+
+  jb-standard
+    https://github.com/nikolat/jb-standard
+
+  フォントに「Nishiki-teki」フォントを指定しています。
+  以下のサイトよりインストールしてお使いください。
+
+  にしき的フォント - TYPVS LITTERARVM NISICIAE
+    https://umihotaru.work/
+
+■ライセンス
+
+□画像内の文字に「Nishiki-teki」フォントを使用しております。
+
+  にしき的フォント - TYPVS LITTERARVM NISICIAE
+    https://umihotaru.work/
+
+□上記以外のテキストファイル、辞書ファイルの類いについて
+  著作者人格権はDonに帰属します
+
+    すくりや
+      https://nikolat.github.io/
+
+  ライセンスは「CC0 1.0 Universal」です。
+
+    Creative Commons - CC0 1.0 Universal
+      http://creativecommons.org/publicdomain/zero/1.0/
+
 </pre>
 			</aside>
 		</article>

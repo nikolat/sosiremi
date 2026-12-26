@@ -44,30 +44,74 @@
 					<dt class="updated">更新日時</dt>
 					<dd class="updated"><time datetime="2026-12-26T11:07:54Z">2026-12-26 20:07:54</time></dd>
 				</dl>
-				<p class="download"><a href="https://github.com/YAYA-shiori/stampcollection/releases/download/v20261226200748-8f72b9c/stampcollection.nar" title="https://github.com/YAYA-shiori/stampcollection/releases/download/v20261226200748-8f72b9c/stampcollection.nar" rel="nofollow" data-filesize="1060.7" data-download_count="7">download</a></p>
+				<p class="download"><a href="https://github.com/YAYA-shiori/stampcollection/releases/download/v20261226200748-8f72b9c/stampcollection.nar" title="https://github.com/YAYA-shiori/stampcollection/releases/download/v20261226200748-8f72b9c/stampcollection.nar" rel="nofollow" data-filesize="1060.7" data-download_count="14">download</a></p>
 				<p class="download install"><a href="x-ukagaka-link:type=install&amp;url=https%3A%2F%2Fgithub.com%2FYAYA-shiori%2Fstampcollection%2Freleases%2Fdownload%2Fv20261226200748-8f72b9c%2Fstampcollection.nar" title="https://github.com/YAYA-shiori/stampcollection/releases/download/v20261226200748-8f72b9c/stampcollection.nar" rel="nofollow">install</a></p>
 			</div>
 			<aside class="readme" aria-label="stampcollection">
 				<h4>readme</h4>
 <pre>
-# プラグイン「スタンプ帳」
 
-[postic](http://navy.nm.land.to/post/)で配布されていたプラグイン「スタンプ帳」について、再配布・改変可の記載があったためYAYA-shioriプロジェクトに収容しました。以降ちびちびとメンテナンスする予定です。
+スタンプ帳　version 1.5.0
 
-## [ダウンロード](https://github.com/YAYA-shiori/stampcollection/releases/latest/download/stampcollection.nar)
+これはゴーストのスタンプを収集するSSP専用プラグインです。
+あまり古すぎるSSPには対応していません。
 
-## YAYA as PLUGIN
 
-このリポジトリは、YAYAでプラグインを作るための辞書「YAYA as PLUGIN」のメインブランチを兼ねています。`system/` の辞書と `yaya.dll`、`yaya.txt`、`system_config.txt` を元にしてください（YAYA 600系、Tc602-9以降が必要です）。
+最初はまっさらなスタンプ帳があるだけです。
+対応しているゴーストから押してもらってください。
+スタンプを押してもらえるゴースト一覧はこちらです。
+ &gt; http://www10.atwiki.jp/postic/pages/13.html
 
-SSPを起動せずに動作を確かめる道具が [tools](tools/README.md) にあります。
 
-## 資料
+スタンプはゴースト一体につき一つまでです。
+貰える条件はそのゴーストによって違います。
+出会ってすぐにあっさり押して貰えるかもしれませんし、なかなか貰えないかもしれません。
 
-- [本来のreadme](readme.txt)
-- [ゴースト作者向け対応解説](sample.txt)
-- [対応ゴーストリスト](http://www10.atwiki.jp/postic/pages/13.html)
+押してもらったスタンプは
+右クリックメニュー＞プラグイン＞スタンプ帳
+で確認できます。
+小さいバルーンでは上手く表示されません（対応法考え中）
 
+よくわからない方はこちらの解説が詳しいのでぜひ。
+http://d.hatena.ne.jp/hinoharu/20080507#1210173143
+
+
+
+
+ほか、細かいこと。
+
+■スタンプを削除する
+スタンプは追加、上書きされるだけで削除はできません。
+どうしても一旦初期化させたい場合はゴーストが起動していない状態でssp.exeと同じ位置に存在する「plugin」内「stampcollection」フォルダを開き、「YAYA_variable.cfg.ays」を削除すれば元のスタンプが1つもない状態に戻ります。
+
+■スタンプをバックアップする、他のSSPに移動する
+ssp.exeと同じ位置に存在する「plugin」内「stampcollection」フォルダを、移動先SSPの同じ位置にコピーすると移動できます。
+（スタンプのデータは「YAYA_variable.cfg.ays」と「icon」フォルダの中身全てです）
+バックアップする場合はこのフォルダをどこか別な場所にコピーして保管しておいてください。
+
+■スタンプをネットワーク更新する
+エクスプローラーを開き、「種類」を「プラグイン」にし、スタンプ帳項目右クリックからできます。
+（それ以外の方法もあるのかもしれませんがよくわかりません）
+
+■スタンプ帳プラグインの扱いについて
+再配布・ゴーストに同梱配布可、改変配布可です。
+（2013/12/28　改変配布不可より可に変更））
+
+
+
+謝辞
+
+「整備班 -The Maintenance Shop-」　http://ms.shillest.net/yaya_as.xhtml
+YAYA as PLUGINを使わせていただきました。
+
+「浮子屋本舗」　http://ukiya.sakura.ne.jp/
+正規表現のサンプルを流用させていただきました。
+
+どうもありがとうございました。
+
+
+一次配布元 postic　http://navy.nm.land.to/post/
+メンテナンス https://github.com/YAYA-shiori/stampcollection
 </pre>
 			</aside>
 		</article>
@@ -165,7 +209,7 @@ SHIORI たちが擬人化して、ゴーストを動かす舞台裏を語る、�
 					<dt class="updated">更新日時</dt>
 					<dd class="updated"><time datetime="2026-12-06T10:09:59Z">2026-12-06 19:09:59</time></dd>
 				</dl>
-				<p class="download"><a href="https://github.com/YAYA-shiori/flele_aya/releases/download/latest/flele_aya.nar" title="https://github.com/YAYA-shiori/flele_aya/releases/download/latest/flele_aya.nar" rel="nofollow" data-filesize="3230.4" data-download_count="28">download</a></p>
+				<p class="download"><a href="https://github.com/YAYA-shiori/flele_aya/releases/download/latest/flele_aya.nar" title="https://github.com/YAYA-shiori/flele_aya/releases/download/latest/flele_aya.nar" rel="nofollow" data-filesize="3230.4" data-download_count="30">download</a></p>
 				<p class="download install"><a href="x-ukagaka-link:type=install&amp;url=https%3A%2F%2Fgithub.com%2FYAYA-shiori%2Fflele_aya%2Freleases%2Fdownload%2Flatest%2Fflele_aya.nar" title="https://github.com/YAYA-shiori/flele_aya/releases/download/latest/flele_aya.nar" rel="nofollow">install</a></p>
 			</div>
 			<aside class="readme" aria-label="flele_aya">
@@ -351,23 +395,105 @@ caramelldansen追加キャラをFLELEのシェルにするゴースト [cmd_to_f
 			<aside class="readme" aria-label="_the_hand_">
 				<h4>readme</h4>
 <pre>
+以下は旧公開ページをGitHubに合わせて最小限変更した内容になります。
 
-&lt;?xml version=&#34;1.0&#34; encoding=&#34;utf-8&#34;?&gt;
-&lt;!DOCTYPE html PUBLIC &#34;-//W3C//DTD XHTML 1.0 Strict//EN&#34;
- &#34;http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd&#34;&gt;
-&lt;html&gt;
-  &lt;head&gt;
-    &lt;title&gt;503 Backend.max_conn reached&lt;/title&gt;
-  &lt;/head&gt;
-  &lt;body&gt;
-    &lt;h1&gt;Error 503 Backend.max_conn reached&lt;/h1&gt;
-    &lt;p&gt;Backend.max_conn reached&lt;/p&gt;
-    &lt;h3&gt;Error 54113&lt;/h3&gt;
-    &lt;p&gt;Details: cache-bur-kbur8200102-BUR 1798300216 2401059714&lt;/p&gt;
-    &lt;hr&gt;
-    &lt;p&gt;Varnish cache server&lt;/p&gt;
-  &lt;/body&gt;
-&lt;/html&gt;
+----------
+
+![タイトル](thumbnail.jpg)
+
+illustration：鈴風さん（http://huuryuu.bake-neko.net/index/index.html）
+
+ここにはまっとうなゴーストはありません。帰れ。
+
+## The Hand phase &#39;xxxx&#39;
+
+![サンプル](shell/master/surface000.png)
+
+↑こんな感じです。いやらしいですね。
+
+### なにこれ
+
+- SAORIで色々いじってみるテスト。
+- 界隈初？のセクハラゴーストです。一緒に立ってるゴーストにあんなことやこんなことをします。
+- ていうか嫌ゴです。
+- 某ゴーストマスタさんに「生理的に受け付けない」と言われました。最強。
+- [右のReleasesから最新版をダウンロード](https://github.com/YAYA-shiori/_the_hand_/releases)できます。（phase &#39;xxxx&#39; 2008-05-29～随時更新）
+
+### 履歴
+
+- 2004/05/?? 第一版作成、しばらくほったらかし
+- 2005/05/09 色々修正して Phase &#34;xx&#34; 作成
+- 2005/05/10 FA-Xさん（http://fa-x.hp.infoseek.co.jp/）作成の「小さいバルーン」を同梱させて頂きました。感謝。
+- 2006/05/25 だーいぶ書き直して、必殺技つけて、Phase &#34;xxx&#34; になりました。
+- 2006/09/29 はんどたん対応。Special Thanks to 高遠結奈さま（http://yuina.s6.xrea.com/）
+- 2006/11/20 はんどたんに声がつきました。Special Thanks to みゅんさん
+- 2007/02/27 必殺技ロジックを更新。必殺技４を追加。
+- 2008/05/29 Phase &#34;xxxx&#34; **大幅な変更なのでアーカイブ入れなおしを推奨します。**
+  - コア部分を最新のYAYAシステムに合わせ書き直し。
+  - トーク少し追加。はんどたん当たり判定追加。
+- 2026/02/23 GitHub YAYA-shiori org.に収容
+
+### 制限事項やなんか
+
+- SSP 1.10.00 (RC1)以上でないとほぼ使えません。
+- 他のゴーストと一緒に立てて、放っておくか、ダブルクリックしてください。
+- ちょっと重いです。
+
+## はんどたん
+
+- 高遠結奈様が作成してくださった、The Handの追加シェルです。
+- シェルを変えるとHandの挙動も変わります。
+- かわいいです。
+
+高遠結奈様「つきゆり」
+http://yuina.s6.xrea.com/
+
+「つきゆり」内「The Hand」専用シェル「Hand Girl」公開場所
+http://yuina.s6.xrea.com/ukagaka/
+
+## Hand関連ドキュメント
+
+### Hand用の特殊処理を行いたい方へ
+
+詳しくは [Hand特殊イベント](hand_special_event.md) を見てください。
+
+### Hand対応/被対応一覧
+
+Handが特別な対応を行っている、あるいはHandに特別な対応を行って下さってるゴーストの一覧です。
+
+[Hand対応](hand_compatible_ghost.md)
+
+ヴィイさんとコミュニケーション連鎖を行った際のノウハウをまとめました。
+
+[コミュニケーション連鎖](hand_communicate.md)
+
+### お年頃の娘を抱えたゴーストマスター様へ
+
+- うちの娘に何をするんだっ！という方、お申し出下されば触らないようにします。
+
+### はんどたんのできるまで
+
+- http://d.hatena.ne.jp/hakuma/20060920/p2
+- http://yuina.s6.xrea.com/x/diary/nicky.cgi?DT=20060922
+- http://hiho.boo.jp/soramimi/log/eid306.html
+- http://d.hatena.ne.jp/wiz-stargazer/20060921
+- http://metalwing.blog.shinobi.jp/Entry/189/
+- http://metalwing.blog.shinobi.jp/Entry/187/
+- http://niselog.blog.shinobi.jp/Entry/17/
+- http://taimagro.blog.shinobi.jp/Entry/71/
+- http://www12.plala.or.jp/canaanM/pack/s/g001.html
+- http://yuina.s6.xrea.com/x/diary/nicky.cgi?DT=20060929
+
+### 伺デミー
+
+- 伺デミー技術賞予選（2006/08/31）にノミネートいただきました。
+  - Handから一言。[./伺デミー予選突破記念](./伺デミー予選突破記念)
+- 伺デミー技術賞決戦（2006/09/19）にノミネートいただきました。
+
+## ゴーストの扱いについて
+
+基本的になにをしてもオッケーです。
+
 </pre>
 			</aside>
 		</article>

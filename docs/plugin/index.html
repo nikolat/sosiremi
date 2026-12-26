@@ -52,30 +52,74 @@
 					<dt class="updated">更新日時</dt>
 					<dd class="updated"><time datetime="2026-12-26T11:07:54Z">2026-12-26 20:07:54</time></dd>
 				</dl>
-				<p class="download"><a href="https://github.com/YAYA-shiori/stampcollection/releases/download/v20261226200748-8f72b9c/stampcollection.nar" title="https://github.com/YAYA-shiori/stampcollection/releases/download/v20261226200748-8f72b9c/stampcollection.nar" rel="nofollow" data-filesize="1060.7" data-download_count="7">download</a></p>
+				<p class="download"><a href="https://github.com/YAYA-shiori/stampcollection/releases/download/v20261226200748-8f72b9c/stampcollection.nar" title="https://github.com/YAYA-shiori/stampcollection/releases/download/v20261226200748-8f72b9c/stampcollection.nar" rel="nofollow" data-filesize="1060.7" data-download_count="14">download</a></p>
 				<p class="download install"><a href="x-ukagaka-link:type=install&amp;url=https%3A%2F%2Fgithub.com%2FYAYA-shiori%2Fstampcollection%2Freleases%2Fdownload%2Fv20261226200748-8f72b9c%2Fstampcollection.nar" title="https://github.com/YAYA-shiori/stampcollection/releases/download/v20261226200748-8f72b9c/stampcollection.nar" rel="nofollow">install</a></p>
 			</div>
 			<aside class="readme" aria-label="stampcollection">
 				<h4>readme</h4>
 <pre>
-# プラグイン「スタンプ帳」
 
-[postic](http://navy.nm.land.to/post/)で配布されていたプラグイン「スタンプ帳」について、再配布・改変可の記載があったためYAYA-shioriプロジェクトに収容しました。以降ちびちびとメンテナンスする予定です。
+スタンプ帳　version 1.5.0
 
-## [ダウンロード](https://github.com/YAYA-shiori/stampcollection/releases/latest/download/stampcollection.nar)
+これはゴーストのスタンプを収集するSSP専用プラグインです。
+あまり古すぎるSSPには対応していません。
 
-## YAYA as PLUGIN
 
-このリポジトリは、YAYAでプラグインを作るための辞書「YAYA as PLUGIN」のメインブランチを兼ねています。`system/` の辞書と `yaya.dll`、`yaya.txt`、`system_config.txt` を元にしてください（YAYA 600系、Tc602-9以降が必要です）。
+最初はまっさらなスタンプ帳があるだけです。
+対応しているゴーストから押してもらってください。
+スタンプを押してもらえるゴースト一覧はこちらです。
+ &gt; http://www10.atwiki.jp/postic/pages/13.html
 
-SSPを起動せずに動作を確かめる道具が [tools](tools/README.md) にあります。
 
-## 資料
+スタンプはゴースト一体につき一つまでです。
+貰える条件はそのゴーストによって違います。
+出会ってすぐにあっさり押して貰えるかもしれませんし、なかなか貰えないかもしれません。
 
-- [本来のreadme](readme.txt)
-- [ゴースト作者向け対応解説](sample.txt)
-- [対応ゴーストリスト](http://www10.atwiki.jp/postic/pages/13.html)
+押してもらったスタンプは
+右クリックメニュー＞プラグイン＞スタンプ帳
+で確認できます。
+小さいバルーンでは上手く表示されません（対応法考え中）
 
+よくわからない方はこちらの解説が詳しいのでぜひ。
+http://d.hatena.ne.jp/hinoharu/20080507#1210173143
+
+
+
+
+ほか、細かいこと。
+
+■スタンプを削除する
+スタンプは追加、上書きされるだけで削除はできません。
+どうしても一旦初期化させたい場合はゴーストが起動していない状態でssp.exeと同じ位置に存在する「plugin」内「stampcollection」フォルダを開き、「YAYA_variable.cfg.ays」を削除すれば元のスタンプが1つもない状態に戻ります。
+
+■スタンプをバックアップする、他のSSPに移動する
+ssp.exeと同じ位置に存在する「plugin」内「stampcollection」フォルダを、移動先SSPの同じ位置にコピーすると移動できます。
+（スタンプのデータは「YAYA_variable.cfg.ays」と「icon」フォルダの中身全てです）
+バックアップする場合はこのフォルダをどこか別な場所にコピーして保管しておいてください。
+
+■スタンプをネットワーク更新する
+エクスプローラーを開き、「種類」を「プラグイン」にし、スタンプ帳項目右クリックからできます。
+（それ以外の方法もあるのかもしれませんがよくわかりません）
+
+■スタンプ帳プラグインの扱いについて
+再配布・ゴーストに同梱配布可、改変配布可です。
+（2013/12/28　改変配布不可より可に変更））
+
+
+
+謝辞
+
+「整備班 -The Maintenance Shop-」　http://ms.shillest.net/yaya_as.xhtml
+YAYA as PLUGINを使わせていただきました。
+
+「浮子屋本舗」　http://ukiya.sakura.ne.jp/
+正規表現のサンプルを流用させていただきました。
+
+どうもありがとうございました。
+
+
+一次配布元 postic　http://navy.nm.land.to/post/
+メンテナンス https://github.com/YAYA-shiori/stampcollection
 </pre>
 			</aside>
 		</article>
@@ -386,23 +430,66 @@ cl /LD /O2 /MT /Fe:tmidi_msg.dll tmidi_msg.cpp user32.lib shell32.lib
 			<aside class="readme" aria-label="wallet_of_unyu">
 				<h4>readme</h4>
 <pre>
+========================================================================
+【ソフト名称】Wallet of Unyu
+【 制 作 者 】Don
+【 動作環境 】Windows11 25H2 + SSP/2.7.90
+【 タ イ プ 】「伺か」用プラグイン
+【 取扱種別 】フリーウェア
+【 配布月日 】2023-03-26
+【 配 布 元 】https://nikolat.github.io/
+【  備  考  】後述
+========================================================================
+■概要
 
-&lt;?xml version=&#34;1.0&#34; encoding=&#34;utf-8&#34;?&gt;
-&lt;!DOCTYPE html PUBLIC &#34;-//W3C//DTD XHTML 1.0 Strict//EN&#34;
- &#34;http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd&#34;&gt;
-&lt;html&gt;
-  &lt;head&gt;
-    &lt;title&gt;503 Backend.max_conn reached&lt;/title&gt;
-  &lt;/head&gt;
-  &lt;body&gt;
-    &lt;h1&gt;Error 503 Backend.max_conn reached&lt;/h1&gt;
-    &lt;p&gt;Backend.max_conn reached&lt;/p&gt;
-    &lt;h3&gt;Error 54113&lt;/h3&gt;
-    &lt;p&gt;Details: cache-bur-kbur8200036-BUR 1798300247 3290796927&lt;/p&gt;
-    &lt;hr&gt;
-    &lt;p&gt;Varnish cache server&lt;/p&gt;
-  &lt;/body&gt;
-&lt;/html&gt;
+  UNYUとは、伺かの世界で広く流通している暗号通貨です。
+  昔はゆうかもなか1箱10個入りが1,800UNYUで買えたと伝えられています。
+  これはUNYUを自由に出し入れできるお財布プラグインです。
+
+■一般的な暗号通貨との違い
+
+- 暗号化されていません。取引履歴はセーブファイルに平文で記録されています。
+- 誰でも自由に発行できます。5000兆UNYU欲しい。
+- もちろん日本円その他通貨と交換はできません。
+
+■使用方法
+
+- ウォレットに入金する
+  \![raiseplugin,c58b6320-caf8-11ed-a901-0800200c9a66,OnWalletOfUnyu,set,10000,バイト代だよ！ご苦労さま！]
+  [response]
+  ID: OnWalletOfUnyu
+  Reference0: set
+  Reference1: 10000
+
+- ウォレットから出金する
+  \![raiseplugin,c58b6320-caf8-11ed-a901-0800200c9a66,OnWalletOfUnyu,set,-1800,ゆうかもなか一丁！まいどあり！]
+  [response]
+  ID: OnWalletOfUnyu
+  Reference0: set
+  Reference1: 8200
+
+- 現在の所持金を確認する
+  \![raiseplugin,c58b6320-caf8-11ed-a901-0800200c9a66,OnWalletOfUnyu,get]
+  [response]
+  ID: OnWalletOfUnyu
+  Reference0: get
+  Reference1: 8200
+
+- メニューを開く
+  \![raiseplugin,c58b6320-caf8-11ed-a901-0800200c9a66,OnWalletOfUnyu,menu]
+  [response]
+  ID: OnWalletOfUnyu
+  Reference0: menu
+  Reference1: 8200
+
+- プロパティシステムを使って所持金を表示する
+  %property[pluginlist(c58b6320-caf8-11ed-a901-0800200c9a66).ext.amount]
+
+■更新履歴
+
+2023-03-26  Ver1.0  ・新規作成
+2024-03-09  Ver1.1  ・取引毎にセーブファイルを保存(SSPクラッシュ時の保険)
+2026-03-29  Ver1.2  ・プロパティシステム対応
 </pre>
 			</aside>
 		</article>
@@ -536,23 +623,103 @@ SSPでのみ動作確認
 			<aside class="readme" aria-label="ukadonyu">
 				<h4>readme</h4>
 <pre>
+========================================================================
+【ソフト名称】うかどんゅう
+【 制 作 者 】Don
+【 動作環境 】Windows11 21H2 + SSP/2.6.27
+【 タ イ プ 】「伺か」用プラグイン
+【 取扱種別 】フリーウェア
+【 配布月日 】2021-11-23
+【 配 布 元 】http://nikolat.starfree.jp/ukadonyu/
+【  備  考  】後述
+========================================================================
+■概要
 
-&lt;?xml version=&#34;1.0&#34; encoding=&#34;utf-8&#34;?&gt;
-&lt;!DOCTYPE html PUBLIC &#34;-//W3C//DTD XHTML 1.0 Strict//EN&#34;
- &#34;http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd&#34;&gt;
-&lt;html&gt;
-  &lt;head&gt;
-    &lt;title&gt;503 Backend.max_conn reached&lt;/title&gt;
-  &lt;/head&gt;
-  &lt;body&gt;
-    &lt;h1&gt;Error 503 Backend.max_conn reached&lt;/h1&gt;
-    &lt;p&gt;Backend.max_conn reached&lt;/p&gt;
-    &lt;h3&gt;Error 54113&lt;/h3&gt;
-    &lt;p&gt;Details: cache-bur-kbur8200084-BUR 1798300275 2565731856&lt;/p&gt;
-    &lt;hr&gt;
-    &lt;p&gt;Varnish cache server&lt;/p&gt;
-  &lt;/body&gt;
-&lt;/html&gt;
+  これは「伺か」で動作するMastodonクライアント機能拡張プラグインです。
+  主に「うかどん」を想定した設計になっていますが、
+  うかどん以外のMastodonサーバーでも動作するはずです(未検証)。
+
+  うかどん
+    https://ukadon.shillest.net/
+
+  単体で動作させることはできません。
+  本体となるベースウェア「SSP」およびインタフェースとなるゴーストを
+  別途ご用意ください。
+
+  ばぐとら研究所
+    http://ssp.shillest.net/
+
+■使用方法
+
+  設定画面にて以下のパラメータを設定してください
+  Access Tokenのパラメータは必須です。
+  設定画面一番下の「get Access Token (open browser)」から
+  認証手続きを行って下さい。
+
+  Access Token        : 認証用パラメータ
+  Server URL          : MastodonのURL
+  TL get interval     : タイムラインおよびリプライを取得し
+                        タスクトレイバルーン通知をする間隔（分）
+  num of post getting : 一度に取得する投稿数
+
+  上部アイコンをクリックすることで以下の動作をします。
+  左から順番に記述します。
+
+  comment       : トゥート用入力バー準備
+  refresh       : 全ての取得情報を更新
+  home          : メインとなるタイムラインを表示
+  local         : ローカルタイムラインを表示
+  notifications : 返信画面を表示
+  conversations : ダイレクトメッセージ画面を表示
+  favourites    : お気に入り画面を表示
+  settings      : 設定画面表示
+  cancel        : バルーンを閉じる
+
+  タイムライン表示中のアイコンについて
+
+  ・ユーザアイコンをクリックすると返信用トゥート入力バーを表示します。
+  ・トップのユーザアイコンの右のアイコンクリックで
+    ブースト確認画面を開きます。
+  ・その右の星アイコンクリックで
+    表示中のトゥートをfavouritesに追加します。
+  ・さらに右の地球アイコンクリックで
+    表示中のトゥートをブラウザで開きます。
+  ・さらに右の鉛筆アイコンクリックで
+    クリップボードにテキストをコピーします。
+
+  Access Tokenについて
+
+  設定画面からAccess Token設定ページをブラウザで開くことが出来ます。
+  うかどんにアクセスして認証が完了すると必要なパラメータが表示されますので、
+  設定画面から入力してください。
+
+  うかどん以外のサーバーで利用する場合は自分でAccess Tokenを用意する必要があります。
+  参考: https://ouvill.net/from_twitter_to_mastdon/#i-4
+  また、設定画面にてServer URLを自分が利用しているMastodonサーバーのURLに
+  変更してください。
+
+■更新履歴
+
+2021-11-23  Ver0.1  ・新規作成
+2021-11-24  Ver1.0  ・正式版公開
+2021-11-28  Ver1.1  ・ローカルタイムライン追加(認証不要)
+2021-11-29  Ver1.2  ・改行を改良
+2021-12-01  Ver1.3  ・スタンプを大きく表示
+                    ・添付画像を表示
+2021-12-04  Ver1.4  ・&#34;&amp;apos;&#34; を &#34;&#39;&#34; に変換
+2021-12-12  Ver1.5  ・新バージョンの更新通知時にNARを直接ダウンロードできるようにした
+2021-12-15  Ver1.6  ・透過っぽい絵文字は可能な限り透過表示にした
+                      アイコン画像の変更、レイアウト変更
+2022-01-30  Ver1.7  ・API Proxyを廃止し、直接Mastodonサーバーにアクセスするようにした
+                      ※うかどん以外のMastodonサーバーでも使えるようになりました
+2022-02-27  Ver1.8  ・日本語以外の環境で正常に起動できない不具合を修正
+                      display name が未設定の場合に投稿できない不具合を修正
+2022-02-27  Ver1.9  ・display name が未設定のuserのトゥートは代わりにusernameを表示するよう変更
+2022-03-02  Ver2.0  ・非同期処理の不安定化によるエラーの抑制
+                    ・オフライン時にベースウェアをクラッシュさせてしまう不具合を修正
+2022-08-04  Ver2.1  ・バルーン幅の取得に失敗した際にレイアウトをキャッシュしないように変更
+2023-01-19  Ver2.2  ・新バージョンの更新通知時メニューからNARを直接ダウンロードを廃止
+                    ・新バージョンの更新通知時メニューからネットワーク更新を追加
 </pre>
 			</aside>
 		</article>
