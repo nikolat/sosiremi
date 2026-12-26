@@ -12,7 +12,16 @@
     <category>ghost</category>
     <dc:creator>ponapalt</dc:creator>
     <guid isPermaLink="false">ponapalt/claudia</guid>
-    <pubDate>Fri, 25 Dec 2026 14:29:34 +0900</pubDate>
+    <pubDate>Sat, 26 Dec 2026 20:18:01 +0900</pubDate>
+</item>
+<item>
+    <title>stampcollection</title>
+    <link>https://github.com/YAYA-shiori/stampcollection</link>
+    <description>プラグイン「スタンプ帳」</description>
+    <category>plugin</category>
+    <dc:creator>YAYA-shiori</dc:creator>
+    <guid isPermaLink="false">YAYA-shiori/stampcollection</guid>
+    <pubDate>Sat, 26 Dec 2026 20:07:54 +0900</pubDate>
 </item>
 <item>
     <title>slapstick_navy_base</title>
@@ -400,15 +409,6 @@
     <dc:creator>tukinami</dc:creator>
     <guid isPermaLink="false">tukinami/doll_at_the_bay_window</guid>
     <pubDate>Sun, 17 May 2026 10:55:31 +0900</pubDate>
-</item>
-<item>
-    <title>stampcollection</title>
-    <link>https://github.com/YAYA-shiori/stampcollection</link>
-    <description>プラグイン「スタンプ帳」</description>
-    <category>plugin</category>
-    <dc:creator>YAYA-shiori</dc:creator>
-    <guid isPermaLink="false">YAYA-shiori/stampcollection</guid>
-    <pubDate>Mon, 30 Mar 2026 10:27:42 +0900</pubDate>
 </item>
 <item>
     <title>FortuneTeller_FiniteSeaslugTheorem</title>
