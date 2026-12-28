@@ -33,7 +33,7 @@
                     "title": "claudia.nar",
                     "size_in_bytes": 14095452,
                     "_ex": {
-                        "download_count": 1
+                        "download_count": 2
                     }
                 }
             ]
@@ -369,39 +369,6 @@
             ]
         },
         {
-            "id": "ponapalt/bonsyou",
-            "url": "https://github.com/ponapalt/bonsyou",
-            "title": "bonsyou",
-            "content_text": "# 梵鐘/MMOBPG\n\n伺か（SSP）用のゴースト。梵鐘（`\\0`）と撞木（`\\1`）が登場する。\n\n- 作者: SSP BUGTRAQ\n- 公開: 2011 年末\n- 最終改修: 2026 年\n\n## リンク\n\n- 配布先: <https://ponadocs.shillest.net/bonsyou/>\n- リポジトリ: <https://github.com/ponapalt/bonsyou>\n- BTS: <http://ssp.shillest.net/>\n\n## ライセンス\n\nYAYA のシステム辞書と DLL（`yaya.dll`）を除き、すべて NYSL / パブリックドメインとする。\nどなたも煮るなり焼くなり、お好きにどうぞ。\n\n- システム辞書（[yaya-dic](https://github.com/YAYA-shiori/yaya-dic)）: Public Domain（Unlicense）\n- `yaya.dll`: 同梱の YAYA のライセンスに従う\n\n## 連絡\n\n何かいい改良を思いついたら、BTS（<http://ssp.shillest.net/>）に投げ込んでもらえると、いろいろおもしろいことになるかもしれません。\n",
-            "summary": "",
-            "date_published": "2026-12-06T10:12:35Z",
-            "date_modified": "2026-12-06T10:12:36Z",
-            "authors": [
-                {
-                    "name": "ponapalt",
-                    "url": "https://github.com/ponapalt",
-                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "sosiremi",
-                "ukagaka",
-                "ukagaka-ghost"
-            ],
-            "attachments": [
-                {
-                    "url": "https://github.com/ponapalt/bonsyou/releases/download/latest/bonsyou.nar",
-                    "mime_type": "application/octet-stream",
-                    "title": "bonsyou.nar",
-                    "size_in_bytes": 2784565,
-                    "_ex": {
-                        "download_count": 6
-                    }
-                }
-            ]
-        },
-        {
             "id": "YAYA-shiori/shiories",
             "url": "https://github.com/YAYA-shiori/shiories",
             "title": "shiories",
@@ -462,7 +429,7 @@
                     "title": "flele_aya.nar",
                     "size_in_bytes": 3307926,
                     "_ex": {
-                        "download_count": 30
+                        "download_count": 32
                     }
                 }
             ]
@@ -495,7 +462,7 @@
                     "title": "_the_hand_.nar",
                     "size_in_bytes": 4885019,
                     "_ex": {
-                        "download_count": 8
+                        "download_count": 9
                     }
                 }
             ]
@@ -743,7 +710,7 @@
                     "title": "simultaneous-interpreter.nar",
                     "size_in_bytes": 1370318,
                     "_ex": {
-                        "download_count": 785
+                        "download_count": 786
                     }
                 }
             ]
@@ -1269,7 +1236,7 @@
                     "title": "my_own_translator.nar",
                     "size_in_bytes": 10337125,
                     "_ex": {
-                        "download_count": 455
+                        "download_count": 456
                     }
                 }
             ]
