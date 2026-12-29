@@ -6,6 +6,41 @@
     "description": "GitHubで公開されているNARファイルを一覧表示する",
     "items": [
         {
+            "id": "ponapalt/bonsyou",
+            "url": "https://github.com/ponapalt/bonsyou",
+            "title": "bonsyou",
+            "content_text": "# 梵鐘2.0/MMOBPG\n\n伺か（SSP）用のゴースト。梵鐘（`\\0`）と撞木（`\\1`）が登場する。\n\n- 作者: SSP BUGTRAQ & Claudia\n- 公開: 2011 年末\n- 最終改修: 2026 年\n\n## リンク\n\n- 配布先: <https://ponadocs.shillest.net/bonsyou/>\n- リポジトリ: <https://github.com/ponapalt/bonsyou>\n- BTS: <http://ssp.shillest.net/>\n\n## ライセンス\n\n鐘の音（`bonsyou.wav`）と、YAYA のシステム辞書、DLL（`yaya.dll`）を除き、すべて NYSL / パブリックドメインとする。\nどなたも煮るなり焼くなり、お好きにどうぞ。\n\n- 鐘の音（`ghost/master/bonsyou.wav`）: [CC BY 2.1 JP](https://creativecommons.org/licenses/by/2.1/jp/deed.ja)。\n  Jnn 様の[滋賀県姨綺耶山長命寺の梵鐘](https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB:Bonsyou5599.ogg)を加工、ダウンサンプリングしたもの。\n  再配布や改変をするときは、このクレジットを残すこと\n- システム辞書（[yaya-dic](https://github.com/YAYA-shiori/yaya-dic)）: Public Domain（Unlicense）\n- `yaya.dll`: 同梱の YAYA のライセンスに従う\n\n## 連絡\n\n何かいい改良を思いついたら、BTS（<http://ssp.shillest.net/>）に投げ込んでもらえると、いろいろおもしろいことになるかもしれません。\n",
+            "summary": "デスクトップに、鐘を置きます。伺か（SSP）用のゴースト。",
+            "date_published": "2026-12-29T21:22:12Z",
+            "date_modified": "2026-12-29T21:22:12Z",
+            "authors": [
+                {
+                    "name": "ponapalt",
+                    "url": "https://github.com/ponapalt",
+                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ssp",
+                "ukagaka",
+                "ukagaka-ghost",
+                "yaya"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/ponapalt/bonsyou/releases/download/latest/bonsyou.nar",
+                    "mime_type": "application/octet-stream",
+                    "title": "bonsyou.nar",
+                    "size_in_bytes": 3667367,
+                    "_ex": {
+                        "download_count": 0
+                    }
+                }
+            ]
+        },
+        {
             "id": "ponapalt/claudia",
             "url": "https://github.com/ponapalt/claudia",
             "title": "claudia",
@@ -33,7 +68,7 @@
                     "title": "claudia.nar",
                     "size_in_bytes": 14095452,
                     "_ex": {
-                        "download_count": 3
+                        "download_count": 4
                     }
                 }
             ]
@@ -66,7 +101,7 @@
                     "title": "slapstick_navy_base-balloon.nar",
                     "size_in_bytes": 40840,
                     "_ex": {
-                        "download_count": 5
+                        "download_count": 6
                     }
                 }
             ]
@@ -264,7 +299,7 @@
                     "title": "mobilemaster-balloon.nar",
                     "size_in_bytes": 10407,
                     "_ex": {
-                        "download_count": 3
+                        "download_count": 4
                     }
                 }
             ]
@@ -297,7 +332,7 @@
                     "title": "emily4-balloon.nar",
                     "size_in_bytes": 59026,
                     "_ex": {
-                        "download_count": 3
+                        "download_count": 4
                     }
                 }
             ]
@@ -330,7 +365,7 @@
                     "title": "DE10_3001.nar",
                     "size_in_bytes": 29798312,
                     "_ex": {
-                        "download_count": 4
+                        "download_count": 6
                     }
                 }
             ]
