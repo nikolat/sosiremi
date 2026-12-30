@@ -6,6 +6,39 @@
     "description": "GitHubで公開されているNARファイルを一覧表示する",
     "items": [
         {
+            "id": "ponapalt/ponapalt-ghost",
+            "url": "https://github.com/ponapalt/ponapalt-ghost",
+            "title": "ponapalt-ghost",
+            "content_text": "======================================================================\n【 タイトル 】とらぶる☆ばぐとらっく(Trouble BUGTRAQ)\n【  作者　  】整備班\n【 動作環境 】「SSP」が作動する環境\n【 取扱種別 】フリーウェア\n【 転載可否 】要相談\n======================================================================\nこのファイルは、「SSP」用のghostファイルです。\n最新版の「SSP」でご利用ください。\n\nTJさんの作成されたシェルと、設定を使っています。\n\n■プロフィール\n\n所長たん：\n天使。\nばぐとら事務所/研究所の所長。\nゴースト達の面倒を見る立場。\nよくバグる。\nちょっと変。\n\nばぐたん:\n悪魔。\nいたずら好き。\n昔はともかく、今じゃ所長たんと腐れ縁。\n\n■主な機能\n・画像ファイル（BMP、JPG、PNG）をドラッグアンドドロップすると\n　デスクトップの壁紙にしてくれます。\n\n・音楽ファイル（MID、MP3、WAV、WMA、AU、OGG）をドラッグアンドドロップすると\n　自動的に再生を始めます。\n\n\n■謝辞\nかわいい表情豊かなシェルを製作され、世界観までおかりしている\nTJ さん\n\n丁寧なサポートをしてくださる\numeiciさん\n\nいち早くこのゴーストの絵を描いてくださり、オーナードローメニューとして\n使用するのを許可してくださった\n一二戻さん\n\n素敵なバルーン(吹き出し)を作ってくださった\nはっぷんさん\n\nゴーストの原作者である\nくーぷらんさん\n\n以上の方々に心から感謝します。\n\n＊ゴーストの著作権は、整備班にあります。\n　シェルおよびの著作権は、TJ氏にあります。\n　オーナードローメニューの著作権は、うぃん氏にあります。\n\n＊汎用Shioriコアシステムは、umeiciさんの「文」を使用しています。\nhttp://umeici.hp.infoseek.co.jp/etcetera/\n\n＊シェル作成者、TJさんのページはこちらです。\nhttp://seriko.nanika.jp/sstpviewer/\n\n＊バルーン作成者、はっぷんさんのページはこちらです。\nhttp://happen.kotonet.com/\n\n＊オーナードローメニュー画像およびグラフ背景画像の作成者、\n　一二戻 さんのページはこちらです。\nhttp://mid.yu.to/\n\n＊音素材は「WEB WAVE LIB～音と声のOnLine素材集」からお借りしています。\nhttp://www.s-t-t.com/wwl/\n\n＊２次創作やスクリーンショット掲載などはすべて自由です。\n　なお、このプログラムを使用して何らかの損害があった場合、\n　責任は負いかねますのでご了承下さい。\n　基本的に、自己責任の元で使用してください。\n\n＊不都合、要望、感想等ありましたら、是非ともご連絡下さい。\n「とらぶる☆ばぐとらっく」に関する問い合わせ等は全て、\n　整備班 まで。\n\nCopyrightControl 2004-2005 TJ and MaintenanceShop\nAll right reserved.\n",
+            "summary": "",
+            "date_published": "2026-12-30T09:09:56Z",
+            "date_modified": "2026-12-30T09:09:56Z",
+            "authors": [
+                {
+                    "name": "ponapalt",
+                    "url": "https://github.com/ponapalt",
+                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/ponapalt/ponapalt-ghost/releases/download/latest/niseSSP_verHa.nar",
+                    "mime_type": "application/octet-stream",
+                    "title": "niseSSP_verHa.nar",
+                    "size_in_bytes": 124372,
+                    "_ex": {
+                        "download_count": 1
+                    }
+                }
+            ]
+        },
+        {
             "id": "ponapalt/bonsyou",
             "url": "https://github.com/ponapalt/bonsyou",
             "title": "bonsyou",
@@ -35,7 +68,7 @@
                     "title": "bonsyou.nar",
                     "size_in_bytes": 3667367,
                     "_ex": {
-                        "download_count": 4
+                        "download_count": 6
                     }
                 }
             ]
@@ -168,39 +201,6 @@
                     "size_in_bytes": 2051374,
                     "_ex": {
                         "download_count": 9
-                    }
-                }
-            ]
-        },
-        {
-            "id": "ponapalt/ponapalt-ghost",
-            "url": "https://github.com/ponapalt/ponapalt-ghost",
-            "title": "ponapalt-ghost",
-            "content_text": "======================================================================\n【 タイトル 】とらぶる☆ばぐとらっく(Trouble BUGTRAQ)\n【  作者　  】整備班\n【 動作環境 】「SSP」が作動する環境\n【 取扱種別 】フリーウェア\n【 転載可否 】要相談\n======================================================================\nこのファイルは、「SSP」用のghostファイルです。\n最新版の「SSP」でご利用ください。\n\nTJさんの作成されたシェルと、設定を使っています。\n\n■プロフィール\n\n所長たん：\n天使。\nばぐとら事務所/研究所の所長。\nゴースト達の面倒を見る立場。\nよくバグる。\nちょっと変。\n\nばぐたん:\n悪魔。\nいたずら好き。\n昔はともかく、今じゃ所長たんと腐れ縁。\n\n■主な機能\n・画像ファイル（BMP、JPG、PNG）をドラッグアンドドロップすると\n　デスクトップの壁紙にしてくれます。\n\n・音楽ファイル（MID、MP3、WAV、WMA、AU、OGG）をドラッグアンドドロップすると\n　自動的に再生を始めます。\n\n\n■謝辞\nかわいい表情豊かなシェルを製作され、世界観までおかりしている\nTJ さん\n\n丁寧なサポートをしてくださる\numeiciさん\n\nいち早くこのゴーストの絵を描いてくださり、オーナードローメニューとして\n使用するのを許可してくださった\n一二戻さん\n\n素敵なバルーン(吹き出し)を作ってくださった\nはっぷんさん\n\nゴーストの原作者である\nくーぷらんさん\n\n以上の方々に心から感謝します。\n\n＊ゴーストの著作権は、整備班にあります。\n　シェルおよびの著作権は、TJ氏にあります。\n　オーナードローメニューの著作権は、うぃん氏にあります。\n\n＊汎用Shioriコアシステムは、umeiciさんの「文」を使用しています。\nhttp://umeici.hp.infoseek.co.jp/etcetera/\n\n＊シェル作成者、TJさんのページはこちらです。\nhttp://seriko.nanika.jp/sstpviewer/\n\n＊バルーン作成者、はっぷんさんのページはこちらです。\nhttp://happen.kotonet.com/\n\n＊オーナードローメニュー画像およびグラフ背景画像の作成者、\n　一二戻 さんのページはこちらです。\nhttp://mid.yu.to/\n\n＊音素材は「WEB WAVE LIB～音と声のOnLine素材集」からお借りしています。\nhttp://www.s-t-t.com/wwl/\n\n＊２次創作やスクリーンショット掲載などはすべて自由です。\n　なお、このプログラムを使用して何らかの損害があった場合、\n　責任は負いかねますのでご了承下さい。\n　基本的に、自己責任の元で使用してください。\n\n＊不都合、要望、感想等ありましたら、是非ともご連絡下さい。\n「とらぶる☆ばぐとらっく」に関する問い合わせ等は全て、\n　整備班 まで。\n\nCopyrightControl 2004-2005 TJ and MaintenanceShop\nAll right reserved.\n",
-            "summary": "",
-            "date_published": "2026-12-18T23:24:59Z",
-            "date_modified": "2026-12-18T23:25:00Z",
-            "authors": [
-                {
-                    "name": "ponapalt",
-                    "url": "https://github.com/ponapalt",
-                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "sosiremi",
-                "ukagaka",
-                "ukagaka-ghost"
-            ],
-            "attachments": [
-                {
-                    "url": "https://github.com/ponapalt/ponapalt-ghost/releases/download/latest/niseSSP_verHa.nar",
-                    "mime_type": "application/octet-stream",
-                    "title": "niseSSP_verHa.nar",
-                    "size_in_bytes": 124372,
-                    "_ex": {
-                        "download_count": 4
                     }
                 }
             ]
@@ -398,7 +398,7 @@
                     "title": "DE10_3001.nar",
                     "size_in_bytes": 29798312,
                     "_ex": {
-                        "download_count": 6
+                        "download_count": 7
                     }
                 }
             ]
@@ -497,7 +497,7 @@
                     "title": "_the_hand_.nar",
                     "size_in_bytes": 4885019,
                     "_ex": {
-                        "download_count": 10
+                        "download_count": 11
                     }
                 }
             ]
@@ -1042,7 +1042,7 @@
                     "title": "digital_seconds.nar",
                     "size_in_bytes": 15464,
                     "_ex": {
-                        "download_count": 16
+                        "download_count": 17
                     }
                 }
             ]
