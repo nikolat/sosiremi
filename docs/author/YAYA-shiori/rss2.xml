@@ -6,22 +6,13 @@
 <description>GitHubで公開されているNARファイルを一覧表示する</description>
 <atom:link href="https://nikolat.github.io/sosiremi/author/YAYA-shiori/rss2.xml" rel="self" type="application/rss+xml" />
 <item>
-    <title>stampcollection</title>
-    <link>https://github.com/YAYA-shiori/stampcollection</link>
-    <description>プラグイン「スタンプ帳」</description>
-    <category>plugin</category>
-    <dc:creator>YAYA-shiori</dc:creator>
-    <guid isPermaLink="false">YAYA-shiori/stampcollection</guid>
-    <pubDate>Sat, 26 Dec 2026 20:07:54 +0900</pubDate>
-</item>
-<item>
     <title>shiories</title>
     <link>https://github.com/YAYA-shiori/shiories</link>
     <description>SHIORIES</description>
     <category>ghost</category>
     <dc:creator>YAYA-shiori</dc:creator>
     <guid isPermaLink="false">YAYA-shiori/shiories</guid>
-    <pubDate>Sun, 06 Dec 2026 19:10:21 +0900</pubDate>
+    <pubDate>Thu, 31 Dec 2026 17:46:01 +0900</pubDate>
 </item>
 <item>
     <title>flele_aya</title>
@@ -30,7 +21,7 @@
     <category>ghost</category>
     <dc:creator>YAYA-shiori</dc:creator>
     <guid isPermaLink="false">YAYA-shiori/flele_aya</guid>
-    <pubDate>Sun, 06 Dec 2026 19:09:59 +0900</pubDate>
+    <pubDate>Thu, 31 Dec 2026 17:45:54 +0900</pubDate>
 </item>
 <item>
     <title>_the_hand_</title>
@@ -39,7 +30,16 @@
     <category>ghost</category>
     <dc:creator>YAYA-shiori</dc:creator>
     <guid isPermaLink="false">YAYA-shiori/_the_hand_</guid>
-    <pubDate>Sun, 06 Dec 2026 19:08:27 +0900</pubDate>
+    <pubDate>Thu, 31 Dec 2026 17:45:52 +0900</pubDate>
+</item>
+<item>
+    <title>stampcollection</title>
+    <link>https://github.com/YAYA-shiori/stampcollection</link>
+    <description>プラグイン「スタンプ帳」</description>
+    <category>plugin</category>
+    <dc:creator>YAYA-shiori</dc:creator>
+    <guid isPermaLink="false">YAYA-shiori/stampcollection</guid>
+    <pubDate>Sat, 26 Dec 2026 20:07:54 +0900</pubDate>
 </item>
 <item>
     <title>konnoyayame</title>
