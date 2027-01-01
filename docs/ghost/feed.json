@@ -6,6 +6,435 @@
     "description": "GitHubで公開されているNARファイルを一覧表示する",
     "items": [
         {
+            "id": "lost-nd-xxx/a-wish-may-be-a-star",
+            "url": "https://github.com/lost-nd-xxx/a-wish-may-be-a-star",
+            "title": "a-wish-may-be-a-star",
+            "content_text": "\r\n\r\n\r\n\r\n\r\n　愛しています。\r\n\r\n　誰を？　何を？\r\n\r\n　あなたを。未来を。\r\n\r\n\r\n\r\n\r\n\r\n＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝\r\n\r\n\tゴースト「その祈りは星となる」\r\n\r\n\t筆者　：lost_nd_xxx\r\n\t公開　：2017年8月25日\r\n\t連絡先：http://lnx.flop.jp/\r\n\r\n＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝\r\n■謝辞\r\nマスターシェルはmkbtさんへ依頼しました。\r\n　逆光ツヴェート\r\n　　http://wei.xxxxxxxx.jp/\r\n\r\n■\r\n二次創作や追加ファイル（シェル、バルーン等）は大歓迎です。\r\n詳しくは以下のページをご覧ください。\r\nhttp://lnx.flop.jp/about.html\r\n\r\n※シェルは第三者（mkbt様）の素材です。再配布はできません。\r\n",
+            "summary": "伺かゴースト「その祈りは星となる」",
+            "date_published": "2026-12-31T22:16:58Z",
+            "date_modified": "2026-12-31T22:17:03Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/lost-nd-xxx/a-wish-may-be-a-star/releases/download/v1.0.0/star.nar",
+                    "mime_type": "application/x-nar",
+                    "title": "star.nar",
+                    "size_in_bytes": 2354550,
+                    "_ex": {
+                        "download_count": 1
+                    }
+                }
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/mermaid-alliance",
+            "url": "https://github.com/lost-nd-xxx/mermaid-alliance",
+            "title": "mermaid-alliance",
+            "content_text": "【ゴースト(NAMED)名】\t\t人魚姫同盟\r\n【作者名】\t\t\tlost_nd_xxx\r\n【連絡先】\t\t\thttp://lnx.flop.jp/\r\n\r\n\r\n\r\n【あらすじ】\r\n・十和野奏太と十和野奏子は、双子である。\r\n・奏太は死んだ。\r\n・彼方と奏子は、同盟を結んだ。\r\n\r\n１　同盟員は、奏太をこの世から消さないこと。\r\n２　１の目的に限り、同盟員は協力しあうこと。\r\n\r\n\r\n【世界観】\r\n奏太（そうた）は死んだ。\r\n彼方（かなた）は奏太が好き。\r\n奏子（かなこ）は彼方が嫌い。\r\n\r\n\r\n【登場人物】\r\n彼方/\\0\r\n性格：本人いわく「そんなものはないよ」\r\n奏子/\\1\r\n性格：本人いわく「ゆかいつうかい！」\r\nまいんちゃん/\\p[2]\r\n性格：本人いわく「いやしけい」\r\n\r\n\r\n【操作説明】\r\n・パソコン（まいんちゃん）をダブルクリックすると内部設定\r\n・それ以外の人物をダブルクリックすると喋ります\r\n・絵またはタスクトレイアイコンを右クリックで本体設定/本体機能\r\n・SSP本体のRSSセンサ機能に登録されたポッドキャストを視聴するための設定があります\r\n\r\n\r\n【ショートカットキー】\r\nＺ：発話\r\nＭ：設定\r\n\r\n\r\n【謝辞】\r\n里々/整備班カスタム\r\n　整備班\r\n　　http://ms.shillest.net/\r\n\r\nシェル「Atrata」\r\n　オトヒメ跡地\r\n　　http://1boshi.eek.jp/\r\n\r\n「キャラクターなんとかJ」（同梱物ではありません）\r\n　　http://sourceforge.jp/projects/charactermanaj/\r\n\r\n「少年少女」\r\n　偽典オー\r\n　　http://albireo.watson.jp/\r\n\r\n画像素材（アイコン、オーナードロー背景画像）\r\n　fiddle-de-dee\r\n　　http://fiddle-de-dee.sakura.ne.jp/\r\n\r\n記述の参考\r\n　UKADOC project\r\n　　http://ssp.shillest.net/ukadoc/manual/\r\n　里々wiki\r\n　　http://soliton.sub.jp/satori/\r\n\r\n※シェルは第三者（にせ様「少年少女」、1boshi様「Atrata」）の素材です。再配布はできません。\r\n",
+            "summary": "伺かゴースト「人魚姫同盟」",
+            "date_published": "2027-01-01T00:43:13Z",
+            "date_modified": "2027-01-01T00:43:13Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/lost-nd-xxx/mermaid-alliance/releases/download/v1.0.1/MerD_balloon.nar",
+                    "mime_type": "application/x-nar",
+                    "title": "MerD_balloon.nar",
+                    "size_in_bytes": 39149,
+                    "_ex": {
+                        "download_count": 2
+                    }
+                }
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/this-will-be-my-last-gunshot",
+            "url": "https://github.com/lost-nd-xxx/this-will-be-my-last-gunshot",
+            "title": "this-will-be-my-last-gunshot",
+            "content_text": "＊概要\r\n：これが、私からの最後の手紙になる。\r\n識別名は「LastGunshot」だ。\r\n\r\n毎度のことだけれど、私の字は読みづらいと思うので。\r\n読み上げプログラムを同梱しておいた。\r\nインターフェースは、私を模してある。\r\n\r\nそういうことで、よろしく頼む。\r\n\r\n＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃\r\n\r\n＊操作方法\r\n：私の左肩を叩いてくれれば、ベースウェア設定にない細かい要望を聞くよ。\r\n他の箇所も触ることはできるけど、まあ、お手柔らかに。\r\n\r\n＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃\r\n\r\n＊使用させていただいた素材などについて\r\n：この私の精神はサトウ　Ｍさんのゴーストキットを元に作られているよ。\r\n→　http://sgmh.sakura.ne.jp/tcg/kit/\r\n\r\n偽AIは『里々/整備班カスタム』を使わせてもらっているよ。\r\n→　https://github.com/ponapalt/satoriya-shiori/wiki\r\n\r\nこの私の体、いわゆるシェルは、じるさんのフリーシェル『白衣のエルフver.はっきりまゆ』を使わせてもらっているよ。\r\n→　http://littlerainy.net/\r\n\r\n＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃\r\n\r\n＊最後に\r\n：念の為に、ここにも記しておく。\r\n私は、あなたを、愛している。これからも、ずっと。\r\n\r\n＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃\r\n\r\n＠管理者\r\nlost_nd_xxx（ろすえん）\r\n＠連絡先\r\nhttps://lnx.flop.jp/form/postmail.html\r\n\r\n※シェルは第三者（じる様「白衣のエルフver.はっきりまゆ」）の素材です。再配布はできません。\r\n",
+            "summary": "伺かゴースト「LastGunshot」",
+            "date_published": "2026-12-31T22:17:55Z",
+            "date_modified": "2026-12-31T22:17:56Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/lost-nd-xxx/this-will-be-my-last-gunshot/releases/download/v1.0.0/LastGunshot.nar",
+                    "mime_type": "application/x-nar",
+                    "title": "LastGunshot.nar",
+                    "size_in_bytes": 2015861,
+                    "_ex": {
+                        "download_count": 1
+                    }
+                }
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/embrace_of_hedgehog",
+            "url": "https://github.com/lost-nd-xxx/embrace_of_hedgehog",
+            "title": "embrace_of_hedgehog",
+            "content_text": "\r\n\r\n\r\n\r\n\r\n\r\n\r\n古い日記を見つけた。\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝\r\n\r\n\tゴースト「embrace of hedgehog」\r\n\r\n\t連絡先：http://lnx.flop.jp/\r\n\r\n＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝\r\n\r\n■あらすじ\r\nあの日、夕日の差す保健室で――\r\n\r\n■人物\r\n左 ／ 越取 逾夜 （こしとり ゆや）\r\n自分ではまともだと思っている自意識こじらせ系中学２年生。\r\n保健室登校。\r\n右 ／ 定平 久馬 （さだひら きゅうま）\r\n一見まともにみせかけてやっぱり自意識こじらせ系中学１年生。\r\n健康なのに保健室に入り浸るタイプ。\r\n\r\n■ショートカットキー\r\nｚ：トーク\r\nｍ：設定など\r\n\r\n■ネットワーク更新は？\r\nありません。\r\n\r\n■シェルについて\r\n白兎一哉さま(TWO-GY　幻想遊戯団跡地 ／ http://melonsoda.sakura.ne.jp/indexx.htm )の「夏基と冬霞」「ヴィルとメラウ」を改変の上使用させていただいております。\r\n\r\n■２次創作などについて\r\nちょう歓迎します。\r\n詳しくは以下のアドレスで。\r\n\thttp://lnx.flop.jp/about.html\r\n\r\n■謝辞\r\n「里々/整備班カスタム」を使用しました\r\n\t整備班 -The Maintenance Shop-\r\n\t\thttp://ms.shillest.net/\r\n\r\n写真素材をバルーンに使用しました\r\n\t写真屋水珠\r\n\t\thttp://sora.saiin.net/\r\n\r\n記述を参考にしました\r\n\tUKADOC project\r\n\t\thttp://ssp.shillest.net/ukadoc/manual/\r\n\t里々wiki\r\n\t\thttp://soliton.sub.jp/satori/\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n■20XX.08.XX\r\nまた8月が来た。\r\nあの夕焼けを忘れられないでいる。自分だけが。いつまでも。\r\n\r\n※シェルや素材は第三者（白兎一哉様(TWO-GY)、写真屋水珠様）の制作物です。再配布はできません。\r\n",
+            "summary": "伺かゴースト「embrace of hedgehog」",
+            "date_published": "2026-12-31T22:17:49Z",
+            "date_modified": "2026-12-31T22:17:51Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/lost-nd-xxx/embrace_of_hedgehog/releases/download/v1.0.0/eoh.nar",
+                    "mime_type": "application/x-nar",
+                    "title": "eoh.nar",
+                    "size_in_bytes": 2697604,
+                    "_ex": {
+                        "download_count": 1
+                    }
+                }
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/resh",
+            "url": "https://github.com/lost-nd-xxx/resh",
+            "title": "resh",
+            "content_text": "\r\n\r\n\r\n\r\n\r\n\r\n　　泥にさえ　太陽は　輝いてくれる\r\n\r\n　　Now, a flower is blooming.\r\n\r\n\r\n\r\n\r\n\r\n\r\n＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝\r\n\r\n\tゴースト「その祈りに光あれ」\r\n\r\n\t筆者　：lost_nd_xxx\r\n\t公開　：2014年4月27日\r\n\t連絡先：http://lnx.flop.jp/\r\n\r\n【年齢制限：R15】\r\n15歳未満の方は使用しないでください。\r\n性的な接触を思わせる表現、自死や暴力を扱う表現が含まれます。\r\n\r\n＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝\r\n\r\n■操作説明\r\n人物の上／タスクトレイアイコンで右クリック：本体機能などのメニュー\r\n人物の上でダブルクリック：このゴーストのメニュー\r\nマウスカーソルの形が変わる箇所：人物に干渉（なでる等）\r\n\r\n殴るとかどつくとかの反応はありませんので、どこでダブルクリックしても大丈夫です。\r\n\r\n■謝辞\r\nゴーストのテンプレートとして、「紺野りりす」を使用しています。\r\nSHIORIにYAYAを使用しています。\r\n\t整備班 -The Maintenance Shop-\r\n\t\thttp://ms.shillest.net/yayalilith.xhtml\r\n\r\nマスターシェルはmkbtさんへ依頼しました。\r\n\t逆光ツヴェート\r\n\t\thttp://wei.xxxxxxxx.jp/\r\n\r\n記述を参考にしました。\r\n\t文Wiki「文屋」\r\n\t\thttp://emily.shillest.net/ayaya/\r\n\tUKADOC project\r\n\t\thttp://ssp.shillest.net/ukadoc/manual/\r\n\r\n■\r\n二次創作や追加ファイル（シェル、バルーン等）は大歓迎です。\r\n詳しくは以下のページをご覧ください。\r\nhttp://lnx.flop.jp/about.html\r\n\r\n※シェルは第三者（mkbt様）の素材です。再配布はできません。\r\n",
+            "summary": "伺かゴースト「その祈りに光あれ」",
+            "date_published": "2026-12-31T22:17:44Z",
+            "date_modified": "2026-12-31T22:17:45Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/lost-nd-xxx/resh/releases/download/v1.0.0/resh.nar",
+                    "mime_type": "application/x-nar",
+                    "title": "resh.nar",
+                    "size_in_bytes": 2649274,
+                    "_ex": {
+                        "download_count": 1
+                    }
+                }
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/tautology_on_the_blue_rose",
+            "url": "https://github.com/lost-nd-xxx/tautology_on_the_blue_rose",
+            "title": "tautology_on_the_blue_rose",
+            "content_text": "ゴースト「青い薔薇に届いた君へ」\r\n\r\n＊注意事項\r\nこの作品はフィクションです。実在の人物･団体･事象とは一切関係がありません。\r\nまた、作中で以下の要素が取り扱われますが、作者はそれを推奨しているわけではありません。\r\n・自死\r\n・人権侵害\r\n\r\n＊概要\r\n病気療養中の妹と、その子を治したい兄と、がそれぞれ勝手に思う様を語ります。\r\nランダムトーク主体のゴーストです。\r\nあなたの行動によって事態を変えることはできません。\r\n\r\n願うために生きるのか、生きるために願うのか。\r\n\r\n＊独自操作\r\n・口をつつく\r\nトーク\r\n・頭をつつく\r\nこのゴースト独自の設定項目（喋り頻度、人物交代、あらすじなど）\r\n\r\n＊おすすめバルーン\r\n拙作「ghastly blue」を同時に使用すると、ちょっとした演出が適用されます。\r\n無くても支障はありません。入手は以下からどうぞ。\r\nhttps://lnx.flop.jp/ukgk/#balloon\r\n\r\n＊使用させていただいた素材について\r\n・里々/整備班カスタム\r\nhttp://ms.shillest.net/\r\n\r\n・キャラクターイラスト\r\nいぶ。 様の「うにゅっとしたフリーシェル」を使用しています。\r\nhttps://in0the0rain.web.fc2.com/\r\n※このシェルは第三者（いぶ。／eVe。様）のフリーシェルです。再配布はできません。\r\n\r\n・サムネイルや右クリックメニュー横のフォント\r\nZen Kurenaidoを使用しています。\r\nhttps://fonts.google.com/specimen/Zen+Kurenaido\r\n\r\n・サムネイルのロゴの薔薇のイラスト\r\nLoose 様のイラスト素材を加工して使用しています。\r\nLoose Drawing https://loosedrawing.com/\r\n\r\n＊作者／責任者／連絡先\r\n作者： lost_nd_xxx（ろすえん）\r\n連絡先： https://lnx.flop.jp/#renraku-saki\r\n",
+            "summary": "伺かゴースト「青い薔薇に届いた君へ」",
+            "date_published": "2026-12-31T22:17:40Z",
+            "date_modified": "2026-12-31T22:17:41Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/lost-nd-xxx/tautology_on_the_blue_rose/releases/download/v1.0.0/tautology_on_the_blue_rose.nar",
+                    "mime_type": "application/x-nar",
+                    "title": "tautology_on_the_blue_rose.nar",
+                    "size_in_bytes": 1128857,
+                    "_ex": {
+                        "download_count": 1
+                    }
+                }
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/queenthelost",
+            "url": "https://github.com/lost-nd-xxx/queenthelost",
+            "title": "queenthelost",
+            "content_text": "\r\n\r\n\r\n\r\n\r\n\r\n\r\n――あなたを、ずっと探していた。\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝\r\n\r\n\tゴースト「スルー・ザ・ルッキン・グラス」\r\n\r\n\t作者：lost_nd_xxx\r\n\t公開：2011年1月1日\r\n\t連絡先：http://lnx.flop.jp/\r\n\r\n＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝\r\n\r\n■あらすじ\r\nある日、あなたがビデオチャット系のソフトを起動していると、見知らぬアカウントから通信が――。\r\n\r\n\r\n■このゴーストについて\r\n少女と執事が彼らの（ファンタジー系の）世界について世間話をします。\r\n\r\n\r\n■操作説明\r\nうさぎをダブルクリックで喋り頻度と名前設定、想定問答集です。\r\nまた、トークの他に、うさぎじゃない方にマウスカーソルを乗せてカーソルが変わる箇所で、以下の操作をすると反応があります。他作品と比べ少し特殊です、ご注意ください。\r\nポインタを動かす　　　：「相手のその部位をじっと見る」\r\nダブルクリック　　　　：「相手のその部位を指差す」\r\nマウスホイールころころ：「その部位を触りたいという意思表示」\r\n\r\n\r\n■ショートカットキー\r\nｚ：ランダムトーク\r\nｍ：メニュー\r\n\r\n\r\n■禁止事項など\r\n・二次創作や追加ファイル（シェル、バルーンなど）は大歓迎です。\r\n・配布サイト消失時かつ責任者（lost_nd_xxx）と連絡が取れない場合に限り、無改変での再配布を許可します。\r\n　　それ以外の場合の再配布はだめです。（20141007改定）\r\n\r\n詳しくは以下のページをご参照ください。\r\nhttp://lnx.flop.jp/about.html\r\n\r\n\r\n■謝辞\r\n「里々/整備班カスタム」を使用しています。\r\n\t整備班 -The Maintenance Shop-\r\n\t\thttp://ms.shillest.net/\r\n\r\n「ゴーストキット」をゴースト作成のひな型として使用しました。\r\n\t\thttp://sgmh.sakura.ne.jp/tcg/kit/\r\n\r\nシェルはにせさんに依頼して描いていただきました。\r\n\t偽典オー\r\n\t\thttp://albireo.watson.jp/\r\n\r\n一部画像にスパナさんの以下の素材を使用させていただきました。\r\n\t\thttp://www.pixiv.net/member_illust.php?mode=medium&illust_id=3893790\r\n\r\n記述を参考にしました。\r\n\tUKADOC project\r\n\t\thttp://ssp.shillest.net/ukadoc/manual/\r\n\t里々wiki\r\n\t\thttp://soliton.sub.jp/satori/\r\n\r\n※シェルは第三者（にせ様、一部にスパナ様）の素材です。再配布はできません。\r\n",
+            "summary": "伺かゴースト「スルー・ザ・ルッキン・グラス」",
+            "date_published": "2026-12-31T22:17:32Z",
+            "date_modified": "2026-12-31T22:17:37Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/lost-nd-xxx/queenthelost/releases/download/v1.0.0/queen.nar",
+                    "mime_type": "application/x-nar",
+                    "title": "queen.nar",
+                    "size_in_bytes": 2754806,
+                    "_ex": {
+                        "download_count": 1
+                    }
+                }
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/no_wish",
+            "url": "https://github.com/lost-nd-xxx/no_wish",
+            "title": "no_wish",
+            "content_text": "\r\n\r\n\r\n\r\n\r\n\r\n「わたしはおまえだった。\r\n　おまえもわたしになる、といいのにね」\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝\r\n\r\n\tゴースト「全治全快中庸中立無知無能」\r\n\r\n\t作成者：lost_nd_xxx\r\n\t連絡先：https://lnx.flop.jp/\r\n\r\n＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝\r\n\r\n■あらすじ\r\nあなたはカウンセラーです。\r\nクライエントの話を聞きましょう。\r\n\r\n■ショートカットキー\r\nｚ：トーク\r\nｃ：話しかける\r\nｍ：喋り頻度設定\r\n\r\n■「話しかける」について\r\nシンプルな単語が反応しやすいです。\r\n対応単語数は多くありません。\r\n追加要望は受け付けています、配布サイトからどうぞ。\r\n\r\n■追加シェルについて\r\n追加シェルはちょう募集中です。\r\n追加シェル作成の際、マスターシェルに似せる必要はありません。\r\n\r\n■著作権等について（20131229変更）\r\n以下のページをご覧ください。\r\nhttps://lnx.flop.jp/about.html#rule\r\n\r\n■謝辞\r\n記述を参考にしました。\r\n\tUKADOC project\r\n\t\thttp://ssp.shillest.net/ukadoc/manual/\r\n\t里々wiki\r\n\t\thttp://soliton.sub.jp/satori/\r\n\r\n「里々/整備班カスタム」を使用しました。\r\n\t整備班 -The Maintenance Shop-\r\n\t\thttp://ms.shillest.net/\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n■すぺしゃるさんくす\r\n・着想のきっかけ\r\nユスラさんと朝都はと子さんのtwitter上でのつぶやきです。\r\n\r\n（朝都はと子さんはサイト閉鎖されたのでURLはありません）\r\nユスラさんのサイト\r\n\thttp://aoha.s2.coreblog.jp/\t…青はココル\r\n",
+            "summary": "伺かゴースト「全治全快中庸中立無知無能」",
+            "date_published": "2026-12-31T22:17:28Z",
+            "date_modified": "2026-12-31T22:17:29Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/lost-nd-xxx/no_wish/releases/download/v1.0.0/no_wish.nar",
+                    "mime_type": "application/x-nar",
+                    "title": "no_wish.nar",
+                    "size_in_bytes": 596893,
+                    "_ex": {
+                        "download_count": 1
+                    }
+                }
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/love_gardenia",
+            "url": "https://github.com/lost-nd-xxx/love_gardenia",
+            "title": "love_gardenia",
+            "content_text": "----------------\r\n「クチナシに愛を」\r\n----------------\r\n筆者：lost_nd_xxx\r\n\thttp://lnx.flop.jp/\r\n\r\n\r\n----------------\r\n【操作説明】\r\n----------------\r\n本をダブルクリック：喋り頻度とか名前設定とか（このゴースト固有の内部設定）\r\n人物を右クリック：本体機能、本体設定\r\n\r\n\r\n----------------\r\n【あらすじ／あるいは初回起動】\r\n----------------\r\nええ、ええ、ようこそ。\r\n【二人称】はもう、この世には居ないのです。\r\n死人に口無し。\r\nなんとでも言える。\r\n現し世は、生者のためのものなのですから。\r\nだから、【一人称】は。生きていくために。\r\nもう二度と帰ってこない人のことなど、なんとでも！\r\n\r\n\r\n----------------\r\n【謝辞】\r\n----------------\r\nフリーシェル\"輪廻の砂時計\"\r\n\thttp://www24.big.or.jp/~tir/\r\n\r\nYAYA & 紺野りりす\r\n\thttp://ms.shillest.net/\r\n\r\nUKADOC project\r\n\thttp://ssp.shillest.net/ukadoc/manual/\r\n\r\n文Wiki \"文屋\"\r\n\thttp://emily.shillest.net/ayaya/\r\n\r\n※シェルは第三者（吉野桜様「輪廻の砂時計」改変）の素材です。再配布はできません。\r\n",
+            "summary": "伺かゴースト「クチナシに愛を」",
+            "date_published": "2026-12-31T22:17:24Z",
+            "date_modified": "2026-12-31T22:17:25Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/lost-nd-xxx/love_gardenia/releases/download/v1.0.0/love_gardenia.nar",
+                    "mime_type": "application/x-nar",
+                    "title": "love_gardenia.nar",
+                    "size_in_bytes": 1201473,
+                    "_ex": {
+                        "download_count": 1
+                    }
+                }
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/dictionary_room",
+            "url": "https://github.com/lost-nd-xxx/dictionary_room",
+            "title": "dictionary_room",
+            "content_text": "＃----------------\r\n＠題名\r\n辞書部屋のレコーダー\r\n＃----------------\r\n＠責任者\r\nlost_nd_xxx\r\n＠連絡先\r\nhttp://lnx.flop.jp/\r\n＃----------------\r\n＊つかいかた\r\nこのファイルだけではどうにもなりません。\r\n導入解説( http://keshiki.nobody.jp/ )などを読んで、どうにかしてください。\r\n＃----------------\r\n＃使用素材\r\n＠ペンギン少女Ａ(シェル)\r\nhttp://hello.pv.land.to/\r\n＠里々/整備班カスタム(satori.dll)\r\nhttp://ms.shillest.net/satoriya.xhtml\r\n＃記述を参考にしました\r\n＠UKADOC project\r\nhttp://ssp.shillest.net/ukadoc/manual/\r\n＠里々wiki\r\nhttp://soliton.sub.jp/satori/\r\n＃----------------\r\n＃参考資料\r\n＠中国語の部屋 - Wikipedia\r\nhttps://ja.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E8%AA%9E%E3%81%AE%E9%83%A8%E5%B1%8B\r\n\r\n※シェルは第三者（amo様「ペンギン少女Ａ」）の素材です。再配布はできません。\r\n",
+            "summary": "伺かゴースト「辞書部屋のレコーダー」",
+            "date_published": "2026-12-31T22:17:18Z",
+            "date_modified": "2026-12-31T22:17:21Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/lost-nd-xxx/dictionary_room/releases/download/v1.0.0/dictionary_room.nar",
+                    "mime_type": "application/x-nar",
+                    "title": "dictionary_room.nar",
+                    "size_in_bytes": 1837818,
+                    "_ex": {
+                        "download_count": 1
+                    }
+                }
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/circular_gravity_of_komiyama",
+            "url": "https://github.com/lost-nd-xxx/circular_gravity_of_komiyama",
+            "title": "circular_gravity_of_komiyama",
+            "content_text": "サキュラ・グラビティ\r\nCircular Gravity\r\n----\r\n◆責任者／文章とかを書いた人\r\nlost_nd_xxx\r\n◆連絡先\r\nhttp://lnx.flop.jp/\r\n----\r\n◆操作説明\r\n人物の上半分をクリック：トーク\r\n人物の下半分をクリック：設定画面、ミニゲーム\r\n----\r\n◆ショートカットキー\r\nt トーク\r\nm メニュー\r\n----\r\n◆ミニゲーム説明\r\n言葉を３つ組み合わせてなんとかするミニゲームがあります。\r\n虫食いをクリックして、【主語】【目的語】【述語】の順に並べてください。\r\n----\r\n◆Circular Gravity\r\n父が、昨晩、ついに息を引き取った。\r\n小見山桜は、遠い親族に、引き取られることになる。\r\n\r\n――私は、まだ、何も知らない。\r\n母の顔も、父の秘密も。\r\n\r\n先日父が処分した手帳の一部を、私は密かに保存していた。\r\nこれからこれを、じっくりと読み込んでいこう。\r\n\r\nこの中にきっと、私を引き付けてやまない\"真実\"が、あるはずだから。\r\n----\r\n◆人物紹介\r\n　◇小見山一樹（こみやま／いつき）\r\n彼は私の父親である。\r\nつい先日、逝去した。\r\n　◇小見山花蓮（こみやま／かれん）\r\n彼女は私の父の妹、つまり叔母である。\r\n彼女が逝去した時期は私の誕生よりも前となっている。\r\nだが父なら、医者に偽の診断書を書かせるなど、造作もない、と思う。\r\nそうである根拠も、そうでない根拠も、まだどこにもない。\r\n　◇江上すばる（こうがみ／すばる）\r\n彼女は、小見山家でかつて働いていた使用人、のようだ。\r\n小見山家にいた期間は、そこそこ長かったらしい。\r\n私が物心ついたころには、もういなかった。\r\n----\r\n◆終わりはありますか？\r\nあなたの人生の終わりはいつですか？\r\n忘却が物語に最期を与えるのですか？\r\n（日本語訳：あなたが終わりだと思った時が終わりです）\r\n----\r\n◆謝辞\r\n◇シェル\r\ny作\r\nhttp://yyy.tsuchigumo.com/n/\r\n◇ミニゲームのスクリプト協力\r\nななっち\r\nhttp://nanachi.sakura.ne.jp/\r\n◇記述の参考\r\nUKADOC project\r\nhttp://ssp.shillest.net/ukadoc/manual/\r\n里々wiki\r\nhttp://soliton.sub.jp/satori/\r\n----\r\n\r\n※シェルは第三者（y様）の素材です。再配布はできません。\r\n",
+            "summary": "伺かゴースト「Circular Gravity」",
+            "date_published": "2026-12-31T22:17:11Z",
+            "date_modified": "2026-12-31T22:17:14Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/lost-nd-xxx/circular_gravity_of_komiyama/releases/download/v1.0.0/kmym.nar",
+                    "mime_type": "application/x-nar",
+                    "title": "kmym.nar",
+                    "size_in_bytes": 1515509,
+                    "_ex": {
+                        "download_count": 1
+                    }
+                }
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/a_bookseller_of_the_end",
+            "url": "https://github.com/lost-nd-xxx/a_bookseller_of_the_end",
+            "title": "a_bookseller_of_the_end",
+            "content_text": "# ゴースト『本売りは酔いもせず』\r\n\r\n##はじめに\r\n「本を山ほど相続した。\r\n　俺一人じゃ、読み切ることはとてもできない。\r\n　だが、このまま腐らせる、って訳にも行かなくてな」\r\n\r\n\r\n## 動作環境\r\n最新のSSPでのみ動作確認しています。(2023年5月時点)\r\nそれ以外の環境でも基本的なこと(ランダムトーク、マウス操作に対する反応など)はできるかもしれませんが、操作のしづらさや表示の乱れがあるかもしれません。\r\n\r\n\r\n## このゴーストで出来ること\r\n### ランダムトークを聞く\r\n終末を終えた世界で、本の声が聞こえてきます。\r\n\r\n### ショートカットキーを押す\r\nT: 本の声を聞く(ランダムトーク)\r\nM: このゴースト固有の事柄の確認や変更(人物ダブルクリックと同じ)\r\n\r\n反応しない場合は、以下の事柄を確認してください。\r\n1. 半角入力になっているか\r\n2. このゴーストにフォーカスが合っているか\r\n2については、人物をシングルクリックするとフォーカスを合わせることができます。\r\n\r\n### マウス操作に対する反応を見る\r\nランダムトーク頻度の変更・店などの説明を受ける・専用書架の確認・支払方法の設定・ツケの清算の際は、\r\n本売りをつついてください。(人物をダブルクリック)\r\n極端に小さいバルーンをお使いの場合、操作が困難になる場合もあります。ご了承ください。\r\n\r\nカーソルの変わる箇所で以下のことをすると、触れられていると感じるようです。\r\n* ダブルクリック\r\n* カーソルをしばらく動かす\r\n* マウスホイールを転がす\r\n妙な箇所(眼鏡・煙草)に触れると怒られるかもしれません。\r\n\r\n### 本を購入する/お気に入りの本を並べる(専用書架)\r\n本の声の右下(書架の項目名の左)の白抜きの☆を押すと、その本を購入/あなた専用の書架へ追加できます。\r\n支払いが発生するのは本ごとに初回のみです。\r\n\r\n本の声の右下(書架の項目名の左)の塗り潰しの★を押すと、その本を専用書架から取り除きます。\r\n\r\n### プラグインへの反応\r\n#### Wallet of Unyu\r\n* 「Wallet of Unyu」配布元: https://github.com/nikolat/wallet_of_unyu\r\nプラグインが導入済みかつ有効であれば、以下のようなことができます。\r\n* 本の購入代金をUNYUで支払う\r\n* 溜まったツケをUNYUで清算する\r\n\r\n以下のどれか１つでも当てはまる場合、支払いは強制的にツケになります。\r\n* プラグインが導入済みでない\r\n* 設定で無効になっている\r\n\r\nいずれも、現実の金銭のやりとりは全く発生しません。\r\n\r\n#### スタンプ帳\r\n* 「スタンプ帳」配布元: http://navy.nm.land.to/post/\r\nプラグインが導入済みかつ有効であれば、以下の手順でプラグインにスタンプが押されます。\r\n1. 本売りをつつく\r\n2. バルーンの「店や本について訊く」をクリック\r\n3. バルーンの「ノベルティが欲しい」をクリック\r\n\r\n\r\n## お借りした素材\r\n* フリーシェル「くゆらす憧憬」\r\n    * http://izayou.blog.shinobi.jp/\r\n\r\n* 里々/整備班カスタム\r\n    * http://ms.shillest.net/satoriya.xhtml\r\n\r\n\r\n## 謝辞\r\n本の声の一部の原案・スタンプイラストをおもちよいちさんからご提供いただきました。\r\nこの場を借りてお礼申し上げます。\r\n### おもちよいちさんのゴースト配布ページ\r\n* https://nanachi.sakura.ne.jp/narnaloader/developer.php?developer=omoyoichi\r\n\r\n\r\n## おわりに\r\n「結果として、酔いもせず、ってのは嘘になった。\r\n　終わりに執着しないのなら、そもそも本売りなんてやらねえわな」\r\n\r\n## 作者\r\n作者：ろすえん https://lnx.flop.jp/\r\n\r\n※シェルや素材は第三者（瑠璃蝶様「くゆらす憧憬」、おもちよいち様）の制作物です。再配布はできません。\r\n",
+            "summary": "伺かゴースト「本売りは酔いもせず」",
+            "date_published": "2026-12-31T22:17:05Z",
+            "date_modified": "2026-12-31T22:17:07Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/lost-nd-xxx/a_bookseller_of_the_end/releases/download/v1.0.0/a_bookseller_of_the_end.nar",
+                    "mime_type": "application/x-nar",
+                    "title": "a_bookseller_of_the_end.nar",
+                    "size_in_bytes": 841554,
+                    "_ex": {
+                        "download_count": 1
+                    }
+                }
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/HeavenForYou",
+            "url": "https://github.com/lost-nd-xxx/HeavenForYou",
+            "title": "HeavenForYou",
+            "content_text": "＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝\r\n\r\n\tゴースト「あなたのためのワンルーム」\r\n\r\n\t筆者　：lost_nd_xxx\r\n\t公開　：2019年08月26日\r\n\t連絡先：http://lnx.flop.jp/\r\n\r\n＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝\r\n\r\n◆あらすじ\r\nあ、おかえり。\r\nお茶、冷やしてるのあるよ。あったかいのがいい？\r\nソファのマットレスもさっきまで干してたから、ふかふかだよ。\r\n\r\n……ここがどこか、わからない？　あたしのことも？\r\nそうだね……もう一度、説明するね。\r\n\r\nこのお部屋は、きみのための、安全地帯だよ。\r\nあたしは、るすばん。\r\nきみが外の世界で眠るとね。きみはここへ来て、あたしとお話ししたり、お菓子を食べたりして、ゆっくり過ごすの。\r\nそして、また外へ帰っていく。\r\n\r\nあたしが知ってるのは、これだけ。\r\n……ええと、改めて。おかえりなさい。\r\n\r\n◆操作説明\r\n人物の上／タスクトレイアイコンで右クリック：本体機能などのメニュー\r\n人物の上でダブルクリック：このゴーストのメニュー\r\nマウスカーソルの形が変わる箇所：人物に干渉（なでる等）\r\n殴るとかどつくとかの暴力系はありません。\r\n\r\n◆ガチャとは？\r\n日ごと＋文字列ごとに結果の変わる３連ガチャです。\r\n「青い鳥に渡す」と、Twitterの投稿画面が開きます。\r\n（要するに診断メーカー）\r\n\r\n◆謝辞\r\nゴーストのテンプレートとして、「紺野りりす」を使用しています。\r\nSHIORIにYAYAを使用しています。\r\n\t整備班 -The Maintenance Shop-\r\n\t\thttp://ms.shillest.net/yayalilith.xhtml\r\n\r\nシェルは「冷たくて、静かな」を使用しています。\r\n\t塔書館\r\n\t\thttps://littlerainy.net/\r\n\r\n記述を参考にしました。\r\n\t文Wiki「文屋」\r\n\t\thttp://emily.shillest.net/ayaya/\r\n\tUKADOC project\r\n\t\thttp://ssp.shillest.net/ukadoc/manual/\r\n\r\n色名ガチャについては以下を引用しています。\r\n\thttps://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A7%E3%83%96%E3%82%AB%E3%83%A9%E3%83%BC#X11%E3%81%AE%E8%89%B2%E5%90%8D%E7%A7%B0\r\n星名ガチャについては以下を引用しています。\r\n\thttps://ja.wikipedia.org/wiki/%E5%9B%BD%E9%9A%9B%E5%A4%A9%E6%96%87%E5%AD%A6%E9%80%A3%E5%90%88%E3%81%8C%E5%9B%BA%E6%9C%89%E5%90%8D%E3%82%92%E5%AE%9A%E3%82%81%E3%81%9F%E6%81%92%E6%98%9F%E3%81%AE%E4%B8%80%E8%A6%A7\r\n\r\n◆\r\n二次創作や追加ファイル（シェル、バルーン等）は大歓迎です。\r\n詳しくは以下のページをご覧ください。\r\nhttp://lnx.flop.jp/about.html\r\n\r\n※シェルは第三者（じる様「冷たくて、静かな」）の素材です。再配布はできません。\r\n",
+            "summary": "伺かゴースト「あなたのためのワンルーム」",
+            "date_published": "2026-12-31T22:16:54Z",
+            "date_modified": "2026-12-31T22:16:55Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/lost-nd-xxx/HeavenForYou/releases/download/v1.0.0/heaven.nar",
+                    "mime_type": "application/x-nar",
+                    "title": "heaven.nar",
+                    "size_in_bytes": 2817278,
+                    "_ex": {
+                        "download_count": 1
+                    }
+                }
+            ]
+        },
+        {
             "id": "lost-nd-xxx/FortuneTeller_FiniteSeaslugTheorem",
             "url": "https://github.com/lost-nd-xxx/FortuneTeller_FiniteSeaslugTheorem",
             "title": "FortuneTeller_FiniteSeaslugTheorem",
@@ -204,6 +633,39 @@
             ]
         },
         {
+            "id": "lost-nd-xxx/mancala-board-ghost",
+            "url": "https://github.com/lost-nd-xxx/mancala-board-ghost",
+            "title": "mancala-board-ghost",
+            "content_text": "# うかマンカラ\n\n## これはなに？\n\n伺かゴーストとマンカラ（カラハ）を遊ぶための台ゴーストです。\n\n以下の対戦形式に対応しています。\n\n* 台       vs ユーザ   - 台の内蔵AIと一人で対戦\n* ユーザ   vs ゴースト - 対応ゴーストを相手にユーザが対戦\n* ゴースト vs ゴースト - 対応ゴースト同士が対戦\n\nルールの説明はゴースト内にありますので、そちらをご覧ください。\n\n\n## 対戦の始め方\n\n1. 台を起動する\n2. 必要に応じて、対戦したいゴーストを呼び出しておく\n3. 台をダブルクリックし、対局を開始する\n4. ゴーストと対局する場合は、台を対局待機状態にし、ゴースト側に対局を申し込んでもらう\n\n\n## 対応ゴーストのサンプル\n\n対応ゴーストの実装見本として、以下の2体を配布しています。\n\n* うかマンカラをやるこはく - [配布URL](https://github.com/lost-nd-xxx/mancala-player-amber)\n* うかマンカラをやるアメジスト - [配布URL](https://github.com/lost-nd-xxx/mancala-player-amethyst)\n\nゴースト同士の対戦を試したい場合はこちらをお使いください。\n\n対応ゴーストの作り方は同梱の [mancala_protocol_for_developers.txt](mancala_protocol_for_developers.txt) を参照してください。\n\n\n## 使用素材・ライブラリ\n\n* 絵・辞書に生成AIの生成物が含まれています。\n\n* 蒼空（aosora.dll）\n  * https://github.com/kanadelab/aosora-shiori\n\n* Yusei Magic\n  * https://fonts.google.com/specimen/Yusei+Magic\n  * 画像内の文字として使用。フォントファイルは非同梱。\n\n\n## ライセンス\n\n* aosora.dll は蒼空のライセンスに従います。[license_aosora.txt](ghost/master/license_aosora.txt)\n* それ以外の画像・辞書は CC0です。\n  * [ライセンス文](https://creativecommons.org/publicdomain/zero/1.0/deed.ja)\n  * 自由に使用・改変・再配布できます。\n\n\n## 連絡先\n\n* 作者: ろすえん（lost_nd_xxx）\n* 連絡先: https://lnx.flop.jp/form/postmail.html\n* 更新履歴: https://github.com/lost-nd-xxx/mancala-board-ghost/commits/main/?author=lost-nd-xxx\n",
+            "summary": "うかマンカラ - マンカラをやる台ゴースト",
+            "date_published": "2026-06-26T22:31:45Z",
+            "date_modified": "2026-06-26T22:31:54Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/lost-nd-xxx/mancala-board-ghost/releases/download/v1.0.1/mancala-board-ghost.nar",
+                    "mime_type": "application/x-nar",
+                    "title": "mancala-board-ghost.nar",
+                    "size_in_bytes": 1578002,
+                    "_ex": {
+                        "download_count": 36
+                    }
+                }
+            ]
+        },
+        {
             "id": "lost-nd-xxx/mancala-player-amber",
             "url": "https://github.com/lost-nd-xxx/mancala-player-amber",
             "title": "mancala-player-amber",
@@ -298,6 +760,39 @@
                     "size_in_bytes": 1912108,
                     "_ex": {
                         "download_count": 39
+                    }
+                }
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/LilyNovelPlayer",
+            "url": "https://github.com/lost-nd-xxx/LilyNovelPlayer",
+            "title": "LilyNovelPlayer",
+            "content_text": "────────────────────────\n●「Lily Novel Player」について\n────────────────────────\nリリー・ノベル・プレイヤー……略して「LNP」！\nこれは、ノベルゲームを作れる枠組み的な\nゴースト＆シェル＆バルーンです。\nLilyNovelPlayer製作委員会がお送りします。\n\n────────────────────────\n◎ゴーストの使用方法\n────────────────────────\n・シェルを切り替えると、\nゲームタイトルが切り替わります。\n・その他、詳しくはmasterシェルのreadme.txtを\nお読みください。\n\n────────────────────────\n◎AIの利用について\n────────────────────────\n・2026年10月の更新（里々 Unicode 版への対応）から、\n開発の一部にAI（AnthropicのClaude）を利用しています。\n辞書の修正や不具合の調査、マニュアルの文章、\n動作確認用の道具などに使いました。\nAIによる変更は、すべてろすえんが内容を確認し、\nSSPで動作を確かめてから取り込んでいます。\n・同梱素材のうち、configのサンプルボイスは音声合成ソフト\n「VOICEVOX」で、masterシナリオのBGMは自動作曲サービス\n「CREEVO」で作ったものです。\n詳しくは下の「使用素材とそのライセンスまとめ」と、\n各ツールの公式サイトをご覧ください。\n・画像と効果音はAIによらない素材です。\nただし、 ghost/master/scenarios/master/resources/bg_desktop.png は、\n写真を加工する際に、画像編集ソフトのAI機能\n（背景の自動認識・範囲の選択）を使っています。\n\n────────────────────────\n◎使用素材とそのライセンスまとめ\n────────────────────────\n○里々\nghost/master/satori.dll\n以上のファイルは里々/整備班カスタムです。\n\n里々/整備班カスタム\nhttps://github.com/ukatech/satoriya-shiori\n\n－－－－－－－－－－－－－－－－－－－－－－－－\n〇ファイルセット内画像のフォント\nthumbnail.png\nghost/master/\n　assets/preset/\n　　clickwait.png\n　　gallery_locked.png\n　　menu_backlog.png\n　　menu_config.png\n　　menu_gallery.png\n　　menu_load.png\n　　menu_save.png\n　　nowloading.png\n　　ownerdraw_sidebar.png\n　　resumewindow.png\n　scenarios/master/resources/\n　　Number001.png\n　　Number002.png\n　　Number003.png\n　　Number004.png\n　　Number005.png\n　　Number006.png\n　　Number007.png\n　　Number008.png\n　　Number009.png\n　　Number010.png\n　　bg_desktop.png\n　　nowloading.png\nshell/master/\n　thumbnail.png\n　title1.png\n　title2.png\nLilyNovelPlayerBallon/\n　balloonc0.png\n　balloons2.png\n　balloons3.png\n　cancel_down.png\n　cancel_up.png\n　ok_down.png\n　ok_up.png\n　online.png\ntest_supplement/\n　shell/LilyNovelPlayer_test/\n　　title1.png\n　LilyNovelPlayerBallon_test/\n　　online.png\n　　balloonc0.png\n　　balloons2.png\n　　balloons3.png\n　　cancel_down.png\n　　cancel_up.png\n　　ok_down.png\n　　ok_up.png\nこれらの文字のフォントについて列挙します。\n\n・Halimun\nhttps://creatypestudio.co/halimun/\nフォントファイルを再配布しない場合、\nクレジット表記不要とされています。\n\n・MS UI Gothic\nhttps://learn.microsoft.com/en-us/typography/font-list/ms-gothic#licensing-and-redistribution-info\nフォントファイルを再配布しない場合、\nクレジット表記不要とされています。\n\n・Noto Serif JP\nhttps://fonts.google.com/noto/specimen/Noto+Serif+JP?query=Noto+Serif+JP\n※Open Font License\n\n・Noto Sans JP\nhttps://fonts.google.com/noto/specimen/Noto+Sans+JP?query=Noto+Sans+JP\n※Open Font License\n\n・Murecho\nhttps://fonts.google.com/specimen/Murecho\n※Open Font License\n\n※Open Font Licenseのフォントについて\nフォントファイルを再配布しない場合、\nクレジット表記不要とされています。\n\n－－－－－－－－－－－－－－－－－－－－－－－－\n〇configのサンプルボイス\nghost/master/assets/preset/\n　sample_voice.wav\n以上のファイルはずんだもんの音声ライブラリと、\nVOICEVOXを用いて生成した音声です。\n\n・商用利用　可\n・クレジット表記　必要 (VOICEVOX:ずんだもん)\n\n利用規約ページ\nhttps://zunko.jp/con_ongen_kiyaku.html\n\nVOICEVOX\nhttps://voicevox.hiroshiba.jp/\n\n東北ずん子・ずんだもんPJ 公式サイト\nhttps://zunko.jp/\n\n－－－－－－－－－－－－－－－－－－－－－－－－\n〇masterシナリオのBGM\nghost/master/assets/preset/\n　osorawo_osampo.mp3\n　tanoshii_ukagaka.mp3\n以上のファイルはCREEVOで生成した楽曲です。\nダウンミックス・空白カット等は、\nLilyNovelPlayer製作委員会が行いました。\n\n・商用利用　可\n・クレジット表記　不要\n※歌声の入っていないデータの場合\n\n> CREEVOで生成されたメロディーや伴奏は、\n> パブリックドメイン（著作権なし）のデータとして\n> 扱われます。\nhttps://creevo-music.com/usage#copyright\n\n利用規約ページ\nhttps://creevo-music.com/terms-and-conditions/\n\nCREEVO\nhttps://creevo-music.com/\n\n－－－－－－－－－－－－－－－－－－－－－－－－\n〇ボイス風効果音・configのサンプル効果音\nghost/master/assets/\n　preset/\n　　sample_se.wav\n　preset_chara/voice/\n　　chara_voice1.wav\n　　chara_voice2.wav\n　　chara_voice_douji.wav\n以上のファイルはChipToneにて生成した音声です。\n\n・商用利用　可\n・クレジット表記　不要\n\nChipToneを使用して作成されたサウンドは、\nCC0ライセンスでライセンスされています。\nhttps://creativecommons.org/publicdomain/zero/1.0/deed.ja\n\nChipTone\nhttps://sfbgames.itch.io/chiptone\n\n－－－－－－－－－－－－－－－－－－－－－－－－\n〇上記に該当しないゴースト・シェル・バルーン画像\nLilyNovelPlayer製作委員会の作ったものです。\n※追加シナリオや追加アセットなどは該当しません。\n",
+            "summary": "ノベルゲームを作れる枠組み的なゴースト＆シェル＆バルーン",
+            "date_published": "2026-12-30T21:34:30Z",
+            "date_modified": "2026-12-30T21:34:32Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ],
+            "attachments": [
+                {
+                    "url": "https://github.com/lost-nd-xxx/LilyNovelPlayer/releases/download/v1.0.7/LilyNovelPlayer.nar",
+                    "mime_type": "application/x-nar",
+                    "title": "LilyNovelPlayer.nar",
+                    "size_in_bytes": 6283309,
+                    "_ex": {
+                        "download_count": 4
                     }
                 }
             ]
@@ -859,72 +1354,6 @@
                     "size_in_bytes": 1626272,
                     "_ex": {
                         "download_count": 4
-                    }
-                }
-            ]
-        },
-        {
-            "id": "lost-nd-xxx/LilyNovelPlayer",
-            "url": "https://github.com/lost-nd-xxx/LilyNovelPlayer",
-            "title": "LilyNovelPlayer",
-            "content_text": "────────────────────────\n●「Lily Novel Player」について\n────────────────────────\nリリー・ノベル・プレイヤー……略して「LNP」！\nこれは、ノベルゲームを作れる枠組み的な\nゴースト＆シェル＆バルーンです。\nLilyNovelPlayer製作委員会がお送りします。\n\n────────────────────────\n◎ゴーストの使用方法\n────────────────────────\n・シェルを切り替えると、\nゲームタイトルが切り替わります。\n・その他、詳しくはmasterシェルのreadme.txtを\nお読みください。\n\n────────────────────────\n◎AIの利用について\n────────────────────────\n・2026年10月の更新（里々 Unicode 版への対応）から、\n開発の一部にAI（AnthropicのClaude）を利用しています。\n辞書の修正や不具合の調査、マニュアルの文章、\n動作確認用の道具などに使いました。\nAIによる変更は、すべてろすえんが内容を確認し、\nSSPで動作を確かめてから取り込んでいます。\n・同梱素材のうち、configのサンプルボイスは音声合成ソフト\n「VOICEVOX」で、masterシナリオのBGMは自動作曲サービス\n「CREEVO」で作ったものです。\n詳しくは下の「使用素材とそのライセンスまとめ」と、\n各ツールの公式サイトをご覧ください。\n・画像と効果音はAIによらない素材です。\nただし、 ghost/master/scenarios/master/resources/bg_desktop.png は、\n写真を加工する際に、画像編集ソフトのAI機能\n（背景の自動認識・範囲の選択）を使っています。\n\n────────────────────────\n◎使用素材とそのライセンスまとめ\n────────────────────────\n○里々\nghost/master/satori.dll\n以上のファイルは里々/整備班カスタムです。\n\n里々/整備班カスタム\nhttps://github.com/ukatech/satoriya-shiori\n\n－－－－－－－－－－－－－－－－－－－－－－－－\n〇ファイルセット内画像のフォント\nthumbnail.png\nghost/master/\n　assets/preset/\n　　clickwait.png\n　　gallery_locked.png\n　　menu_backlog.png\n　　menu_config.png\n　　menu_gallery.png\n　　menu_load.png\n　　menu_save.png\n　　nowloading.png\n　　ownerdraw_sidebar.png\n　　resumewindow.png\n　scenarios/master/resources/\n　　Number001.png\n　　Number002.png\n　　Number003.png\n　　Number004.png\n　　Number005.png\n　　Number006.png\n　　Number007.png\n　　Number008.png\n　　Number009.png\n　　Number010.png\n　　bg_desktop.png\n　　nowloading.png\nshell/master/\n　thumbnail.png\n　title1.png\n　title2.png\nLilyNovelPlayerBallon/\n　balloonc0.png\n　balloons2.png\n　balloons3.png\n　cancel_down.png\n　cancel_up.png\n　ok_down.png\n　ok_up.png\n　online.png\ntest_supplement/\n　shell/LilyNovelPlayer_test/\n　　title1.png\n　LilyNovelPlayerBallon_test/\n　　online.png\n　　balloonc0.png\n　　balloons2.png\n　　balloons3.png\n　　cancel_down.png\n　　cancel_up.png\n　　ok_down.png\n　　ok_up.png\nこれらの文字のフォントについて列挙します。\n\n・Halimun\nhttps://creatypestudio.co/halimun/\nフォントファイルを再配布しない場合、\nクレジット表記不要とされています。\n\n・MS UI Gothic\nhttps://learn.microsoft.com/en-us/typography/font-list/ms-gothic#licensing-and-redistribution-info\nフォントファイルを再配布しない場合、\nクレジット表記不要とされています。\n\n・Noto Serif JP\nhttps://fonts.google.com/noto/specimen/Noto+Serif+JP?query=Noto+Serif+JP\n※Open Font License\n\n・Noto Sans JP\nhttps://fonts.google.com/noto/specimen/Noto+Sans+JP?query=Noto+Sans+JP\n※Open Font License\n\n・Murecho\nhttps://fonts.google.com/specimen/Murecho\n※Open Font License\n\n※Open Font Licenseのフォントについて\nフォントファイルを再配布しない場合、\nクレジット表記不要とされています。\n\n－－－－－－－－－－－－－－－－－－－－－－－－\n〇configのサンプルボイス\nghost/master/assets/preset/\n　sample_voice.wav\n以上のファイルはずんだもんの音声ライブラリと、\nVOICEVOXを用いて生成した音声です。\n\n・商用利用　可\n・クレジット表記　必要 (VOICEVOX:ずんだもん)\n\n利用規約ページ\nhttps://zunko.jp/con_ongen_kiyaku.html\n\nVOICEVOX\nhttps://voicevox.hiroshiba.jp/\n\n東北ずん子・ずんだもんPJ 公式サイト\nhttps://zunko.jp/\n\n－－－－－－－－－－－－－－－－－－－－－－－－\n〇masterシナリオのBGM\nghost/master/assets/preset/\n　osorawo_osampo.mp3\n　tanoshii_ukagaka.mp3\n以上のファイルはCREEVOで生成した楽曲です。\nダウンミックス・空白カット等は、\nLilyNovelPlayer製作委員会が行いました。\n\n・商用利用　可\n・クレジット表記　不要\n※歌声の入っていないデータの場合\n\n> CREEVOで生成されたメロディーや伴奏は、\n> パブリックドメイン（著作権なし）のデータとして\n> 扱われます。\nhttps://creevo-music.com/usage#copyright\n\n利用規約ページ\nhttps://creevo-music.com/terms-and-conditions/\n\nCREEVO\nhttps://creevo-music.com/\n\n－－－－－－－－－－－－－－－－－－－－－－－－\n〇ボイス風効果音・configのサンプル効果音\nghost/master/assets/\n　preset/\n　　sample_se.wav\n　preset_chara/voice/\n　　chara_voice1.wav\n　　chara_voice2.wav\n　　chara_voice_douji.wav\n以上のファイルはChipToneにて生成した音声です。\n\n・商用利用　可\n・クレジット表記　不要\n\nChipToneを使用して作成されたサウンドは、\nCC0ライセンスでライセンスされています。\nhttps://creativecommons.org/publicdomain/zero/1.0/deed.ja\n\nChipTone\nhttps://sfbgames.itch.io/chiptone\n\n－－－－－－－－－－－－－－－－－－－－－－－－\n〇上記に該当しないゴースト・シェル・バルーン画像\nLilyNovelPlayer製作委員会の作ったものです。\n※追加シナリオや追加アセットなどは該当しません。\n",
-            "summary": "ノベルゲームを作れる枠組み的なゴースト＆シェル＆バルーン",
-            "date_published": "2026-12-30T21:34:30Z",
-            "date_modified": "2026-12-30T21:34:32Z",
-            "authors": [
-                {
-                    "name": "lost-nd-xxx",
-                    "url": "https://github.com/lost-nd-xxx",
-                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "sosiremi",
-                "ukagaka",
-                "ukagaka-ghost"
-            ],
-            "attachments": [
-                {
-                    "url": "https://github.com/lost-nd-xxx/LilyNovelPlayer/releases/download/v1.0.7/LilyNovelPlayer.nar",
-                    "mime_type": "application/x-nar",
-                    "title": "LilyNovelPlayer.nar",
-                    "size_in_bytes": 6283309,
-                    "_ex": {
-                        "download_count": 4
-                    }
-                }
-            ]
-        },
-        {
-            "id": "lost-nd-xxx/mancala-board-ghost",
-            "url": "https://github.com/lost-nd-xxx/mancala-board-ghost",
-            "title": "mancala-board-ghost",
-            "content_text": "# うかマンカラ\n\n## これはなに？\n\n伺かゴーストとマンカラ（カラハ）を遊ぶための台ゴーストです。\n\n以下の対戦形式に対応しています。\n\n* 台       vs ユーザ   - 台の内蔵AIと一人で対戦\n* ユーザ   vs ゴースト - 対応ゴーストを相手にユーザが対戦\n* ゴースト vs ゴースト - 対応ゴースト同士が対戦\n\nルールの説明はゴースト内にありますので、そちらをご覧ください。\n\n\n## 対戦の始め方\n\n1. 台を起動する\n2. 必要に応じて、対戦したいゴーストを呼び出しておく\n3. 台をダブルクリックし、対局を開始する\n4. ゴーストと対局する場合は、台を対局待機状態にし、ゴースト側に対局を申し込んでもらう\n\n\n## 対応ゴーストのサンプル\n\n対応ゴーストの実装見本として、以下の2体を配布しています。\n\n* うかマンカラをやるこはく - [配布URL](https://github.com/lost-nd-xxx/mancala-player-amber)\n* うかマンカラをやるアメジスト - [配布URL](https://github.com/lost-nd-xxx/mancala-player-amethyst)\n\nゴースト同士の対戦を試したい場合はこちらをお使いください。\n\n対応ゴーストの作り方は同梱の [mancala_protocol_for_developers.txt](mancala_protocol_for_developers.txt) を参照してください。\n\n\n## 使用素材・ライブラリ\n\n* 絵・辞書に生成AIの生成物が含まれています。\n\n* 蒼空（aosora.dll）\n  * https://github.com/kanadelab/aosora-shiori\n\n* Yusei Magic\n  * https://fonts.google.com/specimen/Yusei+Magic\n  * 画像内の文字として使用。フォントファイルは非同梱。\n\n\n## ライセンス\n\n* aosora.dll は蒼空のライセンスに従います。[license_aosora.txt](ghost/master/license_aosora.txt)\n* それ以外の画像・辞書は CC0です。\n  * [ライセンス文](https://creativecommons.org/publicdomain/zero/1.0/deed.ja)\n  * 自由に使用・改変・再配布できます。\n\n\n## 連絡先\n\n* 作者: ろすえん（lost_nd_xxx）\n* 連絡先: https://lnx.flop.jp/form/postmail.html\n* 更新履歴: https://github.com/lost-nd-xxx/mancala-board-ghost/commits/main/?author=lost-nd-xxx\n",
-            "summary": "うかマンカラ - マンカラをやる台ゴースト",
-            "date_published": "2026-06-26T22:31:45Z",
-            "date_modified": "2026-06-26T22:31:54Z",
-            "authors": [
-                {
-                    "name": "lost-nd-xxx",
-                    "url": "https://github.com/lost-nd-xxx",
-                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "sosiremi",
-                "ukagaka",
-                "ukagaka-ghost"
-            ],
-            "attachments": [
-                {
-                    "url": "https://github.com/lost-nd-xxx/mancala-board-ghost/releases/download/v1.0.1/mancala-board-ghost.nar",
-                    "mime_type": "application/x-nar",
-                    "title": "mancala-board-ghost.nar",
-                    "size_in_bytes": 1578002,
-                    "_ex": {
-                        "download_count": 36
                     }
                 }
             ]
@@ -2038,7 +2467,7 @@
                     "title": "Taromati2.nar",
                     "size_in_bytes": 5099837,
                     "_ex": {
-                        "download_count": 28
+                        "download_count": 29
                     }
                 }
             ]
