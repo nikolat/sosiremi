@@ -6,6 +6,33 @@
 <description>GitHubで公開されているNARファイルを一覧表示する</description>
 <atom:link href="https://nikolat.github.io/sosiremi/author/ponapalt/rss2.xml" rel="self" type="application/rss+xml" />
 <item>
+    <title>DE10_3001</title>
+    <link>https://github.com/ponapalt/DE10_3001</link>
+    <description></description>
+    <category>ghost</category>
+    <dc:creator>ponapalt</dc:creator>
+    <guid isPermaLink="false">ponapalt/DE10_3001</guid>
+    <pubDate>Sat, 02 Jan 2027 12:50:00 +0900</pubDate>
+</item>
+<item>
+    <title>claudia</title>
+    <link>https://github.com/ponapalt/claudia</link>
+    <description></description>
+    <category>ghost</category>
+    <dc:creator>ponapalt</dc:creator>
+    <guid isPermaLink="false">ponapalt/claudia</guid>
+    <pubDate>Sat, 02 Jan 2027 12:48:11 +0900</pubDate>
+</item>
+<item>
+    <title>emily4</title>
+    <link>https://github.com/ponapalt/emily4</link>
+    <description></description>
+    <category>ghost</category>
+    <dc:creator>ponapalt</dc:creator>
+    <guid isPermaLink="false">ponapalt/emily4</guid>
+    <pubDate>Sat, 02 Jan 2027 12:45:17 +0900</pubDate>
+</item>
+<item>
     <title>ato5fun</title>
     <link>https://github.com/ponapalt/ato5fun</link>
     <description></description>
@@ -33,24 +60,6 @@
     <pubDate>Thu, 31 Dec 2026 17:46:06 +0900</pubDate>
 </item>
 <item>
-    <title>claudia</title>
-    <link>https://github.com/ponapalt/claudia</link>
-    <description></description>
-    <category>ghost</category>
-    <dc:creator>ponapalt</dc:creator>
-    <guid isPermaLink="false">ponapalt/claudia</guid>
-    <pubDate>Thu, 31 Dec 2026 17:46:05 +0900</pubDate>
-</item>
-<item>
-    <title>emily4</title>
-    <link>https://github.com/ponapalt/emily4</link>
-    <description></description>
-    <category>ghost</category>
-    <dc:creator>ponapalt</dc:creator>
-    <guid isPermaLink="false">ponapalt/emily4</guid>
-    <pubDate>Thu, 31 Dec 2026 17:45:56 +0900</pubDate>
-</item>
-<item>
     <title>ponyaduma</title>
     <link>https://github.com/ponapalt/ponyaduma</link>
     <description>ぽにゃづまなのです。</description>
@@ -58,15 +67,6 @@
     <dc:creator>ponapalt</dc:creator>
     <guid isPermaLink="false">ponapalt/ponyaduma</guid>
     <pubDate>Thu, 31 Dec 2026 17:45:53 +0900</pubDate>
-</item>
-<item>
-    <title>DE10_3001</title>
-    <link>https://github.com/ponapalt/DE10_3001</link>
-    <description></description>
-    <category>ghost</category>
-    <dc:creator>ponapalt</dc:creator>
-    <guid isPermaLink="false">ponapalt/DE10_3001</guid>
-    <pubDate>Thu, 31 Dec 2026 17:45:52 +0900</pubDate>
 </item>
 <item>
     <title>bonsyou</title>
